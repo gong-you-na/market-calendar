@@ -1,6 +1,6 @@
 # WizView 자동 갱신 런북 (예약 작업이 매 실행마다 따르는 절차)
 
-이 저장소는 Netlify가 그대로 배포하는 정적 사이트입니다. 페이지(`index.html`, `app.js`, `style.css`, `theme.css`, `motion.js`, `crash.js`, `crash.css`)는 건드리지 않고
+이 저장소는 Netlify가 그대로 배포하는 정적 사이트입니다. 페이지(`index.html`, `app.js`, `style.css`, `theme.css`, `motion.js`, `timeline.js`, `timeline.css`)는 건드리지 않고
 `data/*.json`만 갱신해 커밋·푸시하면 Netlify가 자동 재배포합니다.
 
 ## 원칙
@@ -80,7 +80,7 @@ git add data && git commit -m "data: YYYY-MM-DD HH:MM KST 자동 갱신 — <변
 - `heatmap.json.etf` ETF 79종(finviz ETF 맵 그룹 + 해외 EWY·EWT·EWJ·EWZ·FXI·INDA·EEM·EFA + 레버리지 SOXS·SOXL·TQQQ·SQQQ·TSLL + 원자재·코인). 타일 크기는 운용자산(AUM) 제곱근, 캐시 `cache/universe_etf.json` 7일.
 - `market.json` 항목: 미국 탭(S&P500·나스닥·VIX·공포·탐욕·하이일드 스프레드·10년물·달러·금·WTI) / 한국 탭(코스피·코스닥·원/달러·비트코인+업비트 원화·김치프리미엄). 순서·탭은 `config.json.market[].tab`.
 - `voices.json`(수동 아카이브) / `liq.json`(매시간) / `people.json` / `market.json.btc_stocks`(청산맵 옆 비트코인 관련주, `config.json.btc_stocks`) — 위 "매시간 자동 갱신"·"운영자가 채팅으로 전달하는 것" 참고.
-- 페이지 순서: 투쓰의 한마디(링크) → 체온계 → 히트맵 → 마켓 캘린더(다음 7일·달력) → 청산맵 → 실적 → 인물의 한마디. (변경 이력 섹션은 2026-10-21 페이지에서 제거. `events.json.changelog`는 작업 기록용으로 계속 기록하되 화면에는 표시하지 않는다.) 각 섹션 머리에 갱신 주기를 표시하므로 주기를 바꾸면 `index.html`의 `.sec-cad` 문구도 같이 고친다.
+- 페이지 순서: 투쓰의 한마디(링크) → 수출통제 기록부 → 체온계 → 히트맵 → 마켓 캘린더(다음 7일·달력) → 청산맵 → 실적 → 인물의 한마디. (변경 이력 섹션은 2026-10-21 페이지에서 제거. `events.json.changelog`는 작업 기록용으로 계속 기록하되 화면에는 표시하지 않는다.) 각 섹션 머리에 갱신 주기를 표시하므로 주기를 바꾸면 `index.html`의 `.sec-cad` 문구도 같이 고친다.
 - (2026-11-09 운영자 결정, 컴플라이언스) 브라우저 실시간 보정과 Netlify 중계 서버(`netlify/functions/yf.js`, Yahoo·CBOE 재배포 구조)를 삭제했다. 페이지는 배포본 `data/*.json`(하루 2회 스냅샷)과 매시간 `live` 브랜치 청산맵만 읽는다. 중계 서버를 다시 만들지 않는다.
 
 ## 학습기업 추가·변경
@@ -92,7 +92,8 @@ git add data && git commit -m "data: YYYY-MM-DD HH:MM KST 자동 갱신 — <변
 - `market.json`의 `fg`(공포·탐욕)·`hy`(하이일드 스프레드)는 `scripts/sentiment.py`가 만든다(`src` 필드가 있어 브라우저 5분 실시간 보정 대상이 아님).
   - `hy`: FRED `BAMLH0A0HYM2`(ICE BofA US High Yield OAS, %), 하루 늦게 공표되어 기준일이 미국 종가보다 하루 이를 수 있다. FRED는 브라우저 UA를 거절하므로 `WizView-data-updater/1.0` UA로 받는다.
   - `fg`: 위즈뷰 자체 산출(CNN 지수 아님 — CNN은 자동 수집을 막고 있어 쓰지 않는다). 모멘텀(S&P500÷125일선)·변동성(VIX÷50일 평균, 뒤집음)·정크본드(하이일드 스프레드, 뒤집음)·안전자산(S&P500−IEF 20일 수익률 차) 4개를 최근 252거래일 백분위(0~100)로 바꿔 평균. 구간: <25 극단적 공포 · <45 공포 · <55 중립 · <75 탐욕 · 그 이상 극단적 탐욕.
-- `crash.json` 코스피 급락 진료 기록부(투쓰의 한마디 바로 아래 섹션). `scripts/update_crash.py`가 숫자(`series`·각 구간 `calc`·`marks.sc_unk`)만 덮어쓰고, 손으로 쓰는 부분(`episodes[].tag/name/start/end/live/cause/turn/vk/summary`, `marks.cb/sc`, `facts`)은 그대로 둔다.
-  - 2026-11-09 운영자 결정(컴플라이언스): 네이버 내부 API 수집 중단(`update_crash.py`의 `NAVER_OFF = True`). 투자자별 순매수(외국인·외국인 선물·기관·개인)는 11/9까지 값만 남고 이후 날짜는 빈 값, 코스피200 −5% 자동 표시(`sc_unk`)는 갱신 정지. 대체 수집처는 운영자 결정 대기.
-  - 정기 갱신 작업은 손으로 쓰는 부분을 바꾸지 않는다. 새 급락(서킷브레이커·매도 사이드카)이 나오면 운영자 요청 시 Claude가 `episodes`에 구간을 추가하고(진행 중이면 `live:true`, 이전 진행 중 구간은 `live` 제거 후 `end` 확정), `marks.cb`·`marks.sc`·`facts`를 고친다. 원인·전환점 문장은 사실만, 숫자는 2곳 교차 확인, 출처 URL은 화면에 안 나오는 `src`에만.
-  - 출처(화면 비표시): 코스피·원/달러·필라델피아 반도체 Yahoo 일봉 / 투자자별 순매수 네이버페이 증권 `m.stock.naver.com/api/index/{KOSPI|FUT}/trend?bizdate=` (최근 3거래일과 빈 날만 다시 받음) / 신용융자·반대매매·예탁금 금융투자협회 FreeSIS `STATSCU0100000070BO`·`STATSCU0100000060BO` / 발동 미확인(빈 삼각형) 날은 코스피200 장중 −5% 이상인 날 자동.
+- `timeline.json` AI 반도체 수출통제 기록부(투쓰의 한마디 바로 아래 섹션, 2026-11-30 신설 · 같은 날 코스피 급락 진료 기록부 `crash.*`는 운영자 결정으로 삭제). **전부 수동**: `events[]`(d·lane us|nv|kr|mk·t·s·n·key·tag·src), `upcoming[]`(d 현지 날짜·kd 한국 날짜·kst 표시 문구·open 공개 여부·est 확정 전), `pending[]`, `chain[]`(연결 지도 4칸), `facts[]`(상단 숫자 4개). 주가 비교 선은 `market.json`의 `spark`(코스피·NVDA·005930·000660)를 페이지가 직접 읽으므로 별도 수집 없음.
+  - 정기 갱신 작업은 이 파일을 바꾸지 않는다. 새 사건·일정은 운영자 요청 시 Claude가 추가한다. 원칙은 다른 섹션과 같다: 사실만(전망·평가 단어 금지), 숫자 2곳 교차 확인, 출처는 화면에 안 나오는 `src`에만, 매체명·"보도" 문구를 `t`·`s`에 쓰지 않는다(발언 장소·기업 공시·정부 기관명은 가능).
+  - 인물 관련 서술은 공시·본인 발언·정부 기관 조치 위주로 적고, 수사·조사 중인 내용은 `tag:"의혹·미확인"`으로 표시한다. 결론이 나면 문장을 고치고 태그를 뗀다.
+  - 지난 일정은 `upcoming`에서 `events`로 옮기고(결과를 `s`에 사실로), `facts`의 D-day 문구와 `updated`를 함께 고친다. `key:true`인 사건은 차트에 번호 마커로 표시되므로 10개 안팎을 유지한다.
+  - 2026-12 예정: 12/1 하원 3개 위원회 비공개 면담 · 12/2 테터 법무총괄 면담 · 12/3 상원 은행위 공개 청문회(KST 12/4 00:00) · 12/10 러트닉 증언(확정 전) · 12/21 원격접근 규칙 운송 중 물량 구제 마감 · 연내 NDAA(수출통제 3법) · 2027-01-19 의견 제출 마감. 이 중 청문회 2건은 `events.json`에도 `t:"mkt"`로 넣어 마켓 캘린더에 보인다.
