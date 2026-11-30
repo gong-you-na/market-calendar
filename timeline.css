@@ -322,3 +322,40 @@ html.mo .tl-tabs.in button:active{transform:scale(.985)}
   #sec-timeline::before{animation:none}
   .tl-pt.on,.tl-cell.tdy .tl-tline,.tl-dbox .sheen{animation:none!important}
 }
+
+/* ───────── 사용 가이드 (빨간 상자 + 화살표) ───────── */
+:root{--tl-red:#E03131;--tl-red-soft:rgba(224,49,49,.14)}
+.tl-guide-btn{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 13px 0 10px;border-radius:999px;background:var(--tl-red);color:#fff;font-size:.78rem;font-weight:800;letter-spacing:-.01em;border:1px solid var(--tl-red);box-shadow:0 8px 20px -10px rgba(224,49,49,.7);transition:transform .35s var(--ease),box-shadow .35s}
+.tl-guide-btn i{width:14px;height:14px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;font-style:normal;font-size:.62rem;line-height:1}
+.tl-guide-btn i::before{content:"?"}
+.tl-guide-btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -10px rgba(224,49,49,.8)}
+@keyframes tl-beacon{0%{box-shadow:0 0 0 0 rgba(224,49,49,.55)}100%{box-shadow:0 0 0 14px rgba(224,49,49,0)}}
+html.mo .tl-guide-btn.new{animation:tl-beacon 1.6s ease-out infinite}
+.tl-nav .tl-guide-btn{width:auto;height:30px;border-radius:999px;font-size:.78rem;line-height:1;color:#fff;display:inline-flex}
+.tl-nav .tl-guide-btn:hover{border-color:var(--tl-red);color:#fff}
+
+.tl-ov{position:absolute;left:0;top:0;width:100%;height:0;z-index:60;pointer-events:none;opacity:0;transition:opacity .3s}
+.tl-ov.on{opacity:1;pointer-events:auto;height:auto}
+html.tl-guiding{scroll-behavior:smooth}
+.tl-ov-box{position:absolute;border:2.5px solid var(--tl-red);border-radius:16px;box-shadow:0 0 0 9999px rgba(20,20,22,.42),0 0 0 6px var(--tl-red-soft);pointer-events:none;transition:left .55s var(--ease),top .55s var(--ease),width .55s var(--ease),height .55s var(--ease)}
+.tl-ov-box::after{content:"";position:absolute;inset:-3px;border-radius:inherit;border:2px solid var(--tl-red);opacity:0}
+@keyframes tl-pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.04);opacity:0}}
+html.mo .tl-ov-box::after{animation:tl-pulse 1.5s ease-out infinite}
+.tl-ov-arrow{position:absolute;overflow:visible;pointer-events:none}
+.tl-ov-arrow .p{fill:none;stroke:var(--tl-red);stroke-width:2.5;stroke-linecap:round}
+html.mo .tl-ov-arrow .p.draw{stroke-dasharray:var(--len,300);stroke-dashoffset:var(--len,300);animation:tl-draw .7s var(--ease) .25s forwards}
+@keyframes tl-draw{to{stroke-dashoffset:0}}
+.tl-ov-card{position:absolute;background:var(--tl-red);color:#fff;border-radius:18px;padding:16px 18px 14px;box-shadow:0 30px 60px -24px rgba(224,49,49,.8),0 10px 30px -10px rgba(0,0,0,.4);transition:left .55s var(--ease),top .55s var(--ease)}
+.tl-ov-card .n{font-family:var(--tl-mono);font-size:.68rem;letter-spacing:.08em;opacity:.85;font-weight:700}
+.tl-ov-card h6{font-size:1.05rem;font-weight:800;letter-spacing:-.02em;margin:6px 0 6px;line-height:1.3}
+.tl-ov-card p{font-size:.84rem;line-height:1.6;margin:0;opacity:.95;word-break:keep-all}
+.tl-ov-card .b{display:flex;align-items:center;gap:8px;margin-top:12px}
+.tl-ov-card .b button{font-size:.78rem;font-weight:800;padding:7px 13px;border-radius:999px;border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.tl-ov-card .b button.next{background:#fff;color:var(--tl-red);border-color:#fff}
+.tl-ov-card .b button:disabled{opacity:.35;cursor:default}
+.tl-ov-card .b .skip{margin-left:auto;border-color:transparent;opacity:.8;font-weight:700}
+.tl-ov-card .b .skip:hover{opacity:1}
+@keyframes tl-pop{0%{transform:translate3d(0,10px,0) scale(.97);opacity:0}100%{transform:none;opacity:1}}
+html.mo .tl-ov-card.pop{animation:tl-pop .45s var(--ease) .15s both}
+@media (prefers-reduced-motion: reduce){.tl-ov-box,.tl-ov-card{transition:none}.tl-ov-box::after,.tl-ov-arrow .p,.tl-ov-card,.tl-guide-btn{animation:none!important}}
+@media (max-width:560px){.tl-guide-btn{padding:0 10px 0 8px;font-size:.72rem}.tl-nav .tl-guide-btn span{display:none}.tl-ov-card{padding:14px 14px 12px}.tl-ov-card h6{font-size:.95rem}.tl-ov-card p{font-size:.8rem}}

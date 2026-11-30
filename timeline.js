@@ -67,7 +67,7 @@
           ${LK.map((k) => `<button type="button" data-f="${k}" aria-pressed="false">${gi(k)}${esc(LANES[k].label)}</button>`).join("")}
         </div>
         <span class="tl-hint" id="tlHint">점을 누르면 아래에 내용이 열립니다 · 가로로 밀어 넘기기</span>
-        <div class="tl-nav"><button type="button" id="tlPrev" aria-label="이전 사건">‹</button><button type="button" id="tlNext" aria-label="다음 사건">›</button></div>
+        <div class="tl-nav"><button type="button" class="tl-guide-btn" id="tlGuideBtn" aria-haspopup="dialog"><i></i>사용 가이드</button><button type="button" id="tlPrev" aria-label="이전 사건">‹</button><button type="button" id="tlNext" aria-label="다음 사건">›</button></div>
       </div>
       <div class="tl-strip" id="tlStrip" tabindex="0" aria-label="가로 타임라인"></div>
       <div class="tl-detail" id="tlDetail" aria-live="polite"></div>
@@ -293,4 +293,68 @@
   new MutationObserver(() => drawChart()).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => drawChart());
   document.fonts?.ready.then(() => drawEdges());
+
+  /* ── 사용 가이드(빨간 상자 + 화살표로 순서 안내) ── */
+  (function guide() {
+    const btn = $("#tlGuideBtn"); if (!btn) return;
+    const GRED = "#E03131";
+    const steps = [
+      { el: () => $(".tl-facts"), t: "① 숫자 네 개부터", s: "이 이슈의 크기를 먼저 잡습니다. 이번 주 의회 출석일, 사임→복귀까지 걸린 날수, 엔비디아 매출에서 중국이 차지하는 비중(2%), 한국 수출에서 반도체가 차지하는 비중(48.9%)." },
+      { el: () => $("#tlStrip"), t: "② 가로 타임라인 — 네 줄을 세로로 읽기", s: "워싱턴·엔비디아·한국 반도체·시장, 네 줄이 날짜 순으로 놓여 있습니다. 같은 날짜를 위아래로 읽으면 '그날 동시에 무슨 일이 있었나'가 보입니다. 검은 번호 점이 주요 사건, 오른쪽 점선 점은 아직 오지 않은 일정입니다." },
+      { el: () => $(".tl-pt.on") || $(".tl-pt.key"), t: "③ 점을 누르면", s: "그날의 사실이 아래 상자에 열립니다. 손가락으로 밀거나 마우스 휠, 키보드 ← →, 오른쪽 위 ‹ › 버튼으로 시간축을 넘길 수 있습니다.", pad: 14 },
+      { el: () => $("#tlDetail"), t: "④ 그날의 상자", s: "날짜·자리·태그·제목·사실·숫자. '의혹·미확인' 태그가 붙은 것은 아직 조사 중인 내용입니다. 예정 일정을 누르면 D-day와 한국시간, 공개 여부가 나옵니다." },
+      { el: () => $("#tlSeg"), t: "⑤ 한 줄만 보고 싶을 때", s: "자리 필터를 누르면 그 줄만 남고 나머지는 흐려집니다. '한국 반도체'를 누르면 삼성전자·SK하이닉스에 실제로 있었던 일만 순서대로 볼 수 있습니다." },
+      { el: () => (OPEN === "chain" ? $('.tl-panel[data-p="chain"] .tl-h') : $('#tlTabs button[data-p="chain"]')), t: "⑥ 연결 지도", s: "워싱턴의 결정이 엔비디아 → 한국 메모리 → 코스피로 내려오는 길과, 미국 규칙이 한국 공장·고객에 직접 닿는 회색 길을 한 장으로 봅니다. 칸을 누르면 타임라인이 그 자리로 걸러집니다.", open: "chain", pos: "up" },
+      { el: () => (OPEN === "chart" ? $('.tl-panel[data-p="chart"] .tl-chartbox') : $('#tlTabs button[data-p="chart"]')), t: "⑦ 주가 비교", s: "엔비디아·삼성전자·SK하이닉스·코스피를 같은 출발선(100)에 놓은 선입니다. 선 위의 번호 점은 타임라인의 번호와 같고, 누르면 그 사건이 열립니다. 하루 두 번 자동 갱신.", open: "chart", pos: "up" },
+      { el: () => (OPEN === "up" ? $('.tl-panel[data-p="up"] .tl-h') : $('#tlTabs button[data-p="up"]')), t: "⑧ 남은 일정과 결론 안 난 것", s: "앞으로의 일정은 D-day로, 아직 끝나지 않은 조사·심사는 '결론 안 난 것'에 따로 둡니다. 결과가 나오면 타임라인의 점으로 옮겨 적습니다. 이상입니다 — 이 기록은 사실과 일정만 적으며 어떤 종목의 매수·매도도 권하지 않습니다.", open: "up", pos: "up" },
+    ];
+    let k = -1, ov = null, raf = 0;
+    const build = () => {
+      ov = document.createElement("div"); ov.className = "tl-ov"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-label", "사용 가이드");
+      ov.innerHTML = `<div class="tl-ov-box"></div><svg class="tl-ov-arrow" aria-hidden="true"><defs><marker id="tlArrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="${GRED}"/></marker></defs><path class="p" /></svg>
+        <div class="tl-ov-card"><div class="n"></div><h6></h6><p></p><div class="b"><button type="button" class="prev">이전</button><span class="pos"></span><button type="button" class="next">다음</button><button type="button" class="skip" aria-label="가이드 닫기">닫기 ✕</button></div></div>`;
+      document.body.appendChild(ov);
+      ov.querySelector(".prev").onclick = () => go(k - 1); ov.querySelector(".next").onclick = () => (k >= steps.length - 1 ? close() : go(k + 1)); ov.querySelector(".skip").onclick = close;
+      ov.addEventListener("click", (e) => { if (e.target === ov) close(); });
+    };
+    const place = () => {
+      if (!ov || k < 0) return; const st = steps[k], el = st.el(); if (!el) return;
+      const r = el.getBoundingClientRect(), pad = st.pad ?? 8, sx = scrollX, sy = scrollY;
+      const box = ov.querySelector(".tl-ov-box"), card = ov.querySelector(".tl-ov-card"), svg = ov.querySelector(".tl-ov-arrow"), path = svg.querySelector(".p");
+      const bx = r.left + sx - pad, by = r.top + sy - pad, bw = r.width + pad * 2, bh = r.height + pad * 2;
+      Object.assign(box.style, { left: bx + "px", top: by + "px", width: bw + "px", height: bh + "px" });
+      // 카드: 상자 아래, 자리 없으면 위
+      const cw = Math.min(380, innerWidth - 24); card.style.width = cw + "px";
+      const ch = card.offsetHeight || 180; const below = st.pos === "up" ? false : (r.bottom + 86 + ch < innerHeight || r.top - 86 - ch < 0);
+      const cx = Math.min(Math.max(r.left + r.width / 2 - cw / 2, 12), innerWidth - cw - 12) + sx;
+      const cy = below ? by + bh + 74 : by - 74 - ch;
+      Object.assign(card.style, { left: cx + "px", top: cy + "px" }); card.classList.toggle("up", !below);
+      // 화살표: 카드 → 상자
+      const ax1 = cx + cw / 2, ay1 = below ? cy : cy + ch, ax2 = Math.min(Math.max(ax1, bx + 24), bx + bw - 24), ay2 = below ? by + bh : by;
+      const L = Math.min(ax1, ax2) - 20, T = Math.min(ay1, ay2) - 20, W = Math.abs(ax1 - ax2) + 40, H = Math.abs(ay1 - ay2) + 40;
+      Object.assign(svg.style, { left: L + "px", top: T + "px", width: W + "px", height: H + "px" }); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      const x1 = ax1 - L, y1 = ay1 - T, x2 = ax2 - L, y2 = ay2 - T, my = (y1 + y2) / 2;
+      path.setAttribute("d", `M${x1} ${y1} C ${x1} ${my}, ${x2} ${my}, ${x2} ${y2}`); path.setAttribute("marker-end", "url(#tlArrowHead)");
+      const len = path.getTotalLength(); path.style.setProperty("--len", len.toFixed(0));
+      path.classList.remove("draw"); void path.getBoundingClientRect(); path.classList.add("draw");
+    };
+    const go = (n) => {
+      k = Math.max(0, Math.min(steps.length - 1, n)); const st = steps[k];
+      if (st.open && OPEN !== st.open) { openPanel(st.open); setTimeout(() => go(n), mo() ? 650 : 60); return; }
+      const el = st.el(); if (!el) return;
+      ov.classList.add("on"); document.documentElement.classList.add("tl-guiding");
+      const c = ov.querySelector(".tl-ov-card"); c.querySelector(".n").textContent = `사용 가이드 ${k + 1} / ${steps.length}`; c.querySelector("h6").textContent = st.t; c.querySelector("p").textContent = st.s;
+      c.querySelector(".pos").textContent = ""; c.querySelector(".prev").disabled = k === 0; c.querySelector(".next").textContent = k === steps.length - 1 ? "끝내기" : "다음 →";
+      c.classList.remove("pop"); void c.offsetWidth; c.classList.add("pop");
+      { const rr = el.getBoundingClientRect(); const want = st.pos === "up" ? innerHeight * 0.42 : Math.max(innerHeight * 0.5 - rr.height / 2, 120); scrollTo({ top: Math.max(0, rr.top + scrollY - want), behavior: mo() ? "smooth" : "auto" }); const par = el.closest(".tl-strip"); if (par) el.scrollIntoView({ behavior: mo() ? "smooth" : "auto", block: "nearest", inline: "center" }); }
+      // 스크롤이 끝난 뒤 위치 계산(여러 번)
+      let t = 0; const tick = () => { place(); if ((t += 1) < 36) raf = requestAnimationFrame(tick); }; cancelAnimationFrame(raf); raf = requestAnimationFrame(tick);
+      try { localStorage.setItem("wv-tl-guide", "1"); } catch (e) { } btn.classList.remove("new");
+    };
+    const close = () => { if (!ov) return; ov.classList.remove("on"); document.documentElement.classList.remove("tl-guiding"); k = -1; cancelAnimationFrame(raf); btn.focus(); };
+    const onKey = (e) => { if (k < 0) return; if (e.key === "Escape") close(); if (e.key === "ArrowRight") go(k + 1); if (e.key === "ArrowLeft") go(k - 1); };
+    btn.addEventListener("click", () => { if (!ov) build(); go(0); });
+    addEventListener("keydown", onKey); addEventListener("resize", place); addEventListener("scroll", () => { if (k >= 0) place(); }, { passive: true });
+    try { if (!localStorage.getItem("wv-tl-guide")) btn.classList.add("new"); } catch (e) { btn.classList.add("new"); }
+  })();
 })();
