@@ -164,11 +164,11 @@
     const lane = `<span class="ln">${gi(it.lane)}${esc(LANES[it.lane]?.label || "")}</span>`;
     if (it.kind === "up") {
       d.innerHTML = `<div class="tl-dbox fut"><div class="m"><span class="dd">${ddTxt(it.d)}</span><span class="d">${esc(it.kst)} <small>(현지 ${md(it.d)})</small></span>${lane}${it.open === true ? `<span class="tl-pill open">공개</span>` : it.open === false ? `<span class="tl-pill">비공개</span>` : ""}${it.est ? `<span class="tl-pill est">확정 전</span>` : ""}</div>
-        <h5>${esc(it.t)}</h5><p>${esc(it.s)}</p></div>`;
+        <h5>${esc(it.t)}</h5><p>${esc(it.s)}</p><i class="sheen"></i></div>`;
     } else {
       const tag = it.tag ? `<span class="tag ${/의혹|미확인/.test(it.tag) ? "warn" : ""}">${esc(it.tag)}</span>` : "";
       d.innerHTML = `<div class="tl-dbox ${it.key ? "key" : ""}"><div class="m"><span class="d">${ymd(it.d)}</span>${lane}${tag}${it.no ? `<span class="tag">차트 ${it.no}</span>` : ""}</div>
-        <h5>${esc(it.t)}</h5><p>${esc(it.s)}</p>${it.n ? `<div class="nums">${it.n.map(([l, v]) => `<span>${esc(l)}<b>${esc(v)}</b></span>`).join("")}</div>` : ""}</div>`;
+        <h5>${esc(it.t)}</h5><p>${esc(it.s)}</p>${it.n ? `<div class="nums">${it.n.map(([l, v]) => `<span>${esc(l)}<b>${esc(v)}</b></span>`).join("")}</div>` : ""}<i class="sheen"></i></div>`;
     }
     requestAnimationFrame(() => requestAnimationFrame(() => d.classList.add("in")));
   }
