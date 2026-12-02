@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-02 06:25 KST",
+ "updated": "2026-12-03 06:21 KST",
  "note": "날짜는 한국시간 기준. ★ 예상일은 공식 일정 확정 전.",
  "changelog": [
+  {
+   "at": "2026-12-03 06:21 KST",
+   "msg": "미국 12/2 종가 반영 — S&P500 7,401(-0.04%)·나스닥 24,689(-0.45%)·VIX 18.4·10년물 5.08%·달러 104.8·금 3,686달러(+1.6%)·WTI 87.42달러·비트코인 59,443달러·원/달러 1,326원. Yahoo ^KS11·^KQ11·한국 종목 12/2 일봉 누락 재발 → 체온계 코스피 5,348.86(+1.22%)·코스닥 732.20(+0.07%)·한국 종목 8개와 히트맵 한국 종목은 15:53 갱신분(마감 후 확정치)을 유지. 청산맵 Binance·Bybit 지역 제한 제외(4개 거래소 합산). 실패한 스크립트 없음"
+  },
+  {
+   "at": "2026-12-03 06:21 KST",
+   "msg": "CRM FY27 3분기 실적(현지 12/2 장후) 매출 116억 3,000만 달러(+13%)·cRPO 336억 달러(+14%)·4분기 가이던스 121.4~122.9억 달러·FY27 462.5~464억 달러를 why에 추가 — SEC 8-K Exhibit 99.1·Investing.com 일치. EPS·주가 반응은 earnings.json 다음 갱신에서 자동 반영"
+  },
+  {
+   "at": "2026-12-03 06:21 KST",
+   "msg": "NEE 4분기 실적(현지 2027-01-26 장전, ★예상일) 추가 — earnings.json next(Nasdaq) 반영, 회사 IR 공지 미확인(지난해는 1/13 공지·1/27 발표)이라 est:true. 그 외 60일 일정은 earnings.json next(CRM 12/2·AVGO 12/9·MU 12/17·JPM 1/14)와 events 일치. 오늘 발표 완료 처리할 미국 지표 없음(12/2 ET 지표 이벤트 없음)"
+  },
   {
    "at": "2026-12-02 06:25 KST",
    "msg": "미국 12/1 종가 반영 — S&P500 7,404(+0.81%)·나스닥 24,800(+1.31%)·VIX 19.2·10년물 5.05%·달러 104.8·WTI 86.25달러(+4.7%)·비트코인 60,181달러·원/달러 1,327원. Yahoo ^KS11·^KQ11·한국 종목 12/1 일봉 누락 재발 → 체온계 코스피 5,284.58(+1.21%)·코스닥 731.72(-0.66%)·한국 종목 8개와 히트맵 한국 종목 1W/1M은 15:46 갱신분(마감 후 확정치)을 유지. 청산맵 Binance·Bybit 지역 제한 제외(4개 거래소 합산). 실패한 스크립트 없음"
@@ -109,18 +121,6 @@
   {
    "at": "2026-11-24 06:16",
    "msg": "60일 일정 점검 — ISM 2027년 일정 미게시(ISM 캘린더 12월까지만, 1/5·1/7 ★ 유지), 12/1 제조업·12/3 서비스업 ISM 날짜 재확인. 거시·휴장 일정 추가 없음"
-  },
-  {
-   "at": "2026-11-21 06:30",
-   "msg": "미국 11/20 종가 반영 — S&P500 6,910(-3.70%)·나스닥 22,618(-5.28%)·VIX 39.8·10년물 4.91%·금 3,527달러(-4.3%)·비트코인 58,143달러. Yahoo ^KS11·^KQ11 3개월 일봉에서 11/20 봉이 누락되어 코스피 4,869·코스닥 646·한국 종목 11/20 종가는 15:46 갱신분을 유지(스크립트 재실행 시 11/19로 되돌아가는 현상, 사본 복원). earnings.json next(DELL 11/24·MRVL·CRWD 12/1·CRM 12/2·AVGO 12/9·MU 12/17·JPM 1/14)와 events 일치. 60일 거시·휴장 일정 추가 없음(ISM 2027 일정 미게시, 1/5·1/7 ★ 유지)"
-  },
-  {
-   "at": "2026-11-21 06:30",
-   "msg": "11월 미시간대 소비자심리 확정치(현지 11/20) result 입력 — 51.5(예비 51.0·10월 48.0), 1년 기대인플레 3.7%(10월 4.7%), 장기 3.3%(10월 3.5%). Yahoo Finance·Kitco·Finimize·Seeking Alpha 일치(컨센서스는 51.5/51.6로 집계 상이). 현재여건·기대지수 세부치는 미시간대 사이트 미갱신으로 미기재"
-  },
-  {
-   "at": "2026-11-20 06:16",
-   "msg": "MU FY27 1분기 실적 12/17 → 12/18 변경·★ 제거 — 회사 공지(11/19) 현지 12/17(목) 오후 2시 30분 MT 콘퍼런스콜(Nasdaq 캘린더 12/16과 달라 config.json next_date 2026-12-17 지정). 회사 보도자료·GlobeNewswire 일치(Trefis 캘린더 12/15는 제3자 집계라 미채택)"
   }
  ],
  "days": {
@@ -3127,6 +3127,50 @@
     }
    }
   ],
+  "2026-11-23": [
+   {
+    "t": "earn",
+    "n": "CrowdStrike FY27 3분기 실적",
+    "imp": 2,
+    "tier": 3,
+    "ticker": "CRWD",
+    "time": "밤 10시 (현지 11/23 장전)",
+    "why": "탐색 · AI 소프트웨어·보안. 연간반복매출(ARR)·순신규 ARR, 구독 매출총이익률, 4분기·연간 가이던스가 발표됩니다. 회사 발표(현지 11/23): 당초 12/1 장 마감 후로 공지했던 발표를 취소하고 11/23 오전 8시 ET(한국시간 밤 10시) 콘퍼런스콜로 앞당겨 발표. 3분기 매출 15억 8,000만 달러(전년比 +28%), ARR 62억 6,000만 달러(+27%), 순신규 ARR 4억 1,920만 달러. FY27 매출 가이던스 60억 7,810만~60억 8,410만 달러로 상향, 4분기 매출 가이던스 16억 3,810만~16억 4,410만 달러. 같은 날 지스케일러를 전량 주식교환(지스케일러 1주당 크라우드스트라이크 1.135주, 약 439억 달러)으로 인수하기로 합의했다고 발표, FY28 하반기 완료 예정(가이던스에는 미반영).",
+    "watch": "EPS·매출 vs 컨센서스, 순신규 ARR, 가이던스",
+    "stocks": [
+     [
+      "크라우드스트라이크",
+      1
+     ],
+     [
+      "사이버보안",
+      0
+     ]
+    ],
+    "src": [
+     {
+      "name": "CrowdStrike IR 보도자료(11/23)",
+      "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial"
+     },
+     {
+      "name": "SEC 8-K Ex.99.1(11/23)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+     },
+     {
+      "name": "Investing.com 11/23",
+      "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-crowdstrike-tops-q3-2026-estimates-shares-fall-on-zscaler-deal-93CH-4976196"
+     },
+     {
+      "name": "Motley Fool 콜 트랜스크립트(11/24)",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/crowdstrike-crwd-q3-2027-earnings-call-transcript/"
+     },
+     {
+      "name": "CrowdStrike 11/4 일정 공지(취소됨)",
+      "url": "https://www.nasdaq.com/press-release/crowdstrike-announces-date-fiscal-third-quarter-2027-financial-results-conference"
+     }
+    ]
+   }
+  ],
   "2026-11-25": [
    {
     "t": "econ",
@@ -3716,7 +3760,7 @@
     "tier": 3,
     "ticker": "CRM",
     "time": "새벽 6시 (현지 12/2 장후)",
-    "why": "탐색 · AI 소프트웨어·보안. 구독 매출, 남은 계약 가치(cRPO), 연간 가이던스가 발표됩니다. 회사 공지(11/10): 현지 12/2 장 마감 후 발표, 웹캐스트 오후 2시 PT(한국시간 12/3 오전 7시).",
+    "why": "탐색 · AI 소프트웨어·보안. 구독 매출, 남은 계약 가치(cRPO), 연간 가이던스가 발표됩니다. 회사 공지(11/10): 현지 12/2 장 마감 후 발표, 웹캐스트 오후 2시 PT(한국시간 12/3 오전 7시). 회사 발표(현지 12/2 장후): FY27 3분기 매출 116억 3,000만 달러(전년比 +13%), 구독·지원 매출 111억 달러(+14%, 인포매티카 4억 5,400만 달러 포함), cRPO 336억 달러(+14%, 고정환율 +15%). 4분기 매출 가이던스 121억 4,000만~122억 9,000만 달러(+8~10%), FY27 연간 매출 가이던스 462억 5,000만~464억 달러(+11~12%). 영업현금흐름 16억 3,400만 달러(-29%). 250억 달러 ASR 최종 정산 완료(누적 1억 3,300만 주 매입).",
     "watch": "EPS·매출 vs 컨센서스, cRPO, 가이던스",
     "stocks": [
      [
@@ -3740,6 +3784,14 @@
      {
       "name": "Yahoo Finance(11/10)",
       "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-announces-date-third-quarter-213000861.html"
+     },
+     {
+      "name": "Salesforce 8-K Exhibit 99.1 (12/2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+     },
+     {
+      "name": "Investing.com 12/2",
+      "url": "https://in.investing.com/news/earnings/salesforce-shares-drop-as-q4-outlook-misses-estimates-q3-beats-5736148"
      }
     ]
    }
@@ -4499,46 +4551,35 @@
     ]
    }
   ],
-  "2026-11-23": [
+  "2027-01-26": [
    {
     "t": "earn",
-    "n": "CrowdStrike FY27 3분기 실적",
+    "n": "NextEra Energy 4분기 실적",
     "imp": 2,
     "tier": 3,
-    "ticker": "CRWD",
-    "time": "밤 10시 (현지 11/23 장전)",
-    "why": "탐색 · AI 소프트웨어·보안. 연간반복매출(ARR)·순신규 ARR, 구독 매출총이익률, 4분기·연간 가이던스가 발표됩니다. 회사 발표(현지 11/23): 당초 12/1 장 마감 후로 공지했던 발표를 취소하고 11/23 오전 8시 ET(한국시간 밤 10시) 콘퍼런스콜로 앞당겨 발표. 3분기 매출 15억 8,000만 달러(전년比 +28%), ARR 62억 6,000만 달러(+27%), 순신규 ARR 4억 1,920만 달러. FY27 매출 가이던스 60억 7,810만~60억 8,410만 달러로 상향, 4분기 매출 가이던스 16억 3,810만~16억 4,410만 달러. 같은 날 지스케일러를 전량 주식교환(지스케일러 1주당 크라우드스트라이크 1.135주, 약 439억 달러)으로 인수하기로 합의했다고 발표, FY28 하반기 완료 예정(가이던스에는 미반영).",
-    "watch": "EPS·매출 vs 컨센서스, 순신규 ARR, 가이던스",
+    "ticker": "NEE",
+    "est": true,
+    "time": "밤 9시 30분 전후 (장전)",
+    "why": "탐색 · 전력·에너지 인프라. 4분기·연간 조정 EPS, 신규 재생에너지·저장장치 수주 잔고, 2027년 조정 EPS 가이던스가 발표됩니다. Nasdaq 캘린더 기준 현지 1/26(화) 장전(★ 회사 공지 전 예상일, 지난해는 1/27 발표).",
+    "watch": "조정 EPS·매출 vs 컨센서스, 수주 잔고(백로그), 2027년 가이던스",
     "stocks": [
      [
-      "크라우드스트라이크",
+      "넥스트에라 에너지",
       1
      ],
      [
-      "사이버보안",
+      "전력·에너지 인프라",
       0
      ]
     ],
     "src": [
      {
-      "name": "CrowdStrike IR 보도자료(11/23)",
-      "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial"
+      "name": "Nasdaq 실적 캘린더",
+      "url": "https://www.nasdaq.com/market-activity/earnings"
      },
      {
-      "name": "SEC 8-K Ex.99.1(11/23)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
-     },
-     {
-      "name": "Investing.com 11/23",
-      "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-crowdstrike-tops-q3-2026-estimates-shares-fall-on-zscaler-deal-93CH-4976196"
-     },
-     {
-      "name": "Motley Fool 콜 트랜스크립트(11/24)",
-      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/24/crowdstrike-crwd-q3-2027-earnings-call-transcript/"
-     },
-     {
-      "name": "CrowdStrike 11/4 일정 공지(취소됨)",
-      "url": "https://www.nasdaq.com/press-release/crowdstrike-announces-date-fiscal-third-quarter-2027-financial-results-conference"
+      "name": "NextEra IR(2026-01-27 4분기 2025 발표)",
+      "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/01-27-2026-123433702"
      }
     ]
    }

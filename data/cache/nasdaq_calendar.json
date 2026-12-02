@@ -3585,5 +3585,18 @@
    "epsForecast": "$6.55",
    "noOfEsts": "8"
   }
+ ],
+ "2026-12-01": [
+  {
+   "eps": "$0.85",
+   "surprise": "7.59",
+   "time": "time-not-supplied",
+   "symbol": "MRVL",
+   "name": "Marvell Technology, Inc.",
+   "marketCap": "$134,753,223,000",
+   "fiscalQuarterEnding": "Oct/2026",
+   "epsForecast": "$0.79",
+   "noOfEsts": "12"
+  }
  ]
 }
