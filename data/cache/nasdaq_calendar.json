@@ -3598,5 +3598,18 @@
    "epsForecast": "$0.79",
    "noOfEsts": "12"
   }
+ ],
+ "2026-12-02": [
+  {
+   "eps": "$3.08",
+   "surprise": "27.8",
+   "time": "time-not-supplied",
+   "symbol": "CRM",
+   "name": "Salesforce, Inc.",
+   "marketCap": "$158,320,509,000",
+   "fiscalQuarterEnding": "Oct/2026",
+   "epsForecast": "$2.41",
+   "noOfEsts": "13"
+  }
  ]
 }
