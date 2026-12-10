@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 06:17 KST",
+ "updated": "2026-12-10 15:47 KST",
  "companies": {
   "MRVL": {
    "name": "마벨 테크",
@@ -2432,16 +2432,7 @@
    "tier": 1,
    "theme": "반도체",
    "mkt": "us",
-   "next": {
-    "date": "2026-12-09",
-    "rt": "post",
-    "est_eps": 3.45,
-    "n_est": "11",
-    "fq": "Oct/2026",
-    "last_year_date": "12/11/2025",
-    "last_year_eps": 1.61,
-    "source": "Nasdaq"
-   },
+   "next": null,
    "history": [
     {
      "date": "2026-09-02",
