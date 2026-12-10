@@ -3611,5 +3611,18 @@
    "epsForecast": "$2.41",
    "noOfEsts": "13"
   }
+ ],
+ "2026-12-09": [
+  {
+   "eps": "$3.60",
+   "surprise": "4.35",
+   "time": "time-not-supplied",
+   "symbol": "AVGO",
+   "name": "Broadcom Inc.",
+   "marketCap": "$1,510,233,340,000",
+   "fiscalQuarterEnding": "Oct/2026",
+   "epsForecast": "$3.45",
+   "noOfEsts": "11"
+  }
  ]
 }
