@@ -1,3519 +1,3526 @@
 {
- "asof": "2026-12-04",
+ "asof": "2026-12-11",
  "items": [
   {
    "t": "AAPL",
    "n": "Apple Inc.",
    "sector": "기술",
    "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 5040000000000.0
-  },
-  {
-   "t": "NVDA",
-   "n": "Nvidia",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 3640000000000.0
+   "cap": 4960000000000.0
   },
   {
    "t": "MSFT",
    "n": "Microsoft",
    "sector": "기술",
    "ind": "Systems Software",
-   "cap": 3470000000000.0
+   "cap": 3280000000000.0
+  },
+  {
+   "t": "NVDA",
+   "n": "Nvidia",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 3020000000000.0
   },
   {
    "t": "AMZN",
    "n": "Amazon",
    "sector": "임의소비재",
    "ind": "Broadline Retail",
-   "cap": 2800000000000.0
+   "cap": 2700000000000.0
   },
   {
    "t": "GOOGL",
    "n": "Alphabet Inc. (Class A)",
    "sector": "커뮤니케이션",
    "ind": "Interactive Media & Services",
-   "cap": 3590000000000.0
+   "cap": 3340000000000.0
   },
   {
    "t": "AVGO",
    "n": "Broadcom",
    "sector": "기술",
    "ind": "Semiconductors",
-   "cap": 1640000000000.0
+   "cap": 1540000000000.0
   },
   {
    "t": "META",
    "n": "Meta Platforms",
    "sector": "커뮤니케이션",
    "ind": "Interactive Media & Services",
-   "cap": 1600000000000.0
+   "cap": 1660000000000.0
   },
   {
    "t": "GOOG",
    "n": "Alphabet Inc. (Class C)",
    "sector": "커뮤니케이션",
    "ind": "Interactive Media & Services",
-   "cap": 3560000000000.0
-  },
-  {
-   "t": "TSLA",
-   "n": "Tesla, Inc.",
-   "sector": "임의소비재",
-   "ind": "Automobile Manufacturers",
-   "cap": 1680000000000.0
+   "cap": 3320000000000.0
   },
   {
    "t": "LLY",
    "n": "Lilly (Eli)",
    "sector": "헬스케어",
    "ind": "Pharmaceuticals",
-   "cap": 1240000000000.0
+   "cap": 1220000000000.0
   },
   {
    "t": "BRK-B",
    "n": "Berkshire Hathaway",
    "sector": "금융",
    "ind": "Multi-Sector Holdings",
-   "cap": 1220000000000.0
+   "cap": 1200000000000.0
   },
   {
-   "t": "MU",
-   "n": "Micron Technology",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 863800000000.0
+   "t": "TSLA",
+   "n": "Tesla, Inc.",
+   "sector": "임의소비재",
+   "ind": "Automobile Manufacturers",
+   "cap": 1380000000000.0
   },
   {
    "t": "JPM",
    "n": "JPMorgan Chase",
    "sector": "금융",
    "ind": "Diversified Banks",
-   "cap": 852210000000.0
+   "cap": 805130000000.0
   },
   {
-   "t": "AMD",
-   "n": "Advanced Micro Devices",
+   "t": "MU",
+   "n": "Micron Technology",
    "sector": "기술",
    "ind": "Semiconductors",
-   "cap": 812310000000.0
+   "cap": 805540000000.0
   },
   {
    "t": "V",
    "n": "Visa Inc.",
    "sector": "금융",
    "ind": "Transaction & Payment Processing Services",
-   "cap": 811730000000.0
+   "cap": 811430000000.0
+  },
+  {
+   "t": "AMD",
+   "n": "Advanced Micro Devices",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 674870000000.0
   },
   {
    "t": "XOM",
    "n": "ExxonMobil",
    "sector": "에너지",
    "ind": "Integrated Oil & Gas",
-   "cap": 658260000000.0
+   "cap": 656800000000.0
   },
   {
    "t": "JNJ",
    "n": "Johnson & Johnson",
    "sector": "헬스케어",
    "ind": "Pharmaceuticals",
-   "cap": 636440000000.0
+   "cap": 619140000000.0
   },
   {
    "t": "WMT",
    "n": "Walmart",
    "sector": "필수소비재",
    "ind": "Consumer Staples Merchandise Retail",
-   "cap": 998040000000.0
+   "cap": 986800000000.0
   },
   {
    "t": "MA",
    "n": "Mastercard",
    "sector": "금융",
    "ind": "Transaction & Payment Processing Services",
-   "cap": 580930000000.0
+   "cap": 577890000000.0
   },
   {
    "t": "ABBV",
    "n": "AbbVie",
    "sector": "헬스케어",
    "ind": "Biotechnology",
-   "cap": 504830000000.0
+   "cap": 517980000000.0
   },
   {
    "t": "COST",
    "n": "Costco",
    "sector": "필수소비재",
    "ind": "Consumer Staples Merchandise Retail",
-   "cap": 485340000000.0
+   "cap": 473250000000.0
   },
   {
    "t": "CSCO",
    "n": "Cisco",
    "sector": "기술",
    "ind": "Communications Equipment",
-   "cap": 429960000000.0
-  },
-  {
-   "t": "CVX",
-   "n": "Chevron Corporation",
-   "sector": "에너지",
-   "ind": "Integrated Oil & Gas",
-   "cap": 414310000000.0
+   "cap": 457640000000.0
   },
   {
    "t": "PLTR",
    "n": "Palantir Technologies",
    "sector": "기술",
    "ind": "Application Software",
-   "cap": 437970000000.0
+   "cap": 435810000000.0
+  },
+  {
+   "t": "CVX",
+   "n": "Chevron Corporation",
+   "sector": "에너지",
+   "ind": "Integrated Oil & Gas",
+   "cap": 409920000000.0
   },
   {
    "t": "PG",
    "n": "Procter & Gamble",
    "sector": "필수소비재",
    "ind": "Personal Care Products",
-   "cap": 405960000000.0
-  },
-  {
-   "t": "PANW",
-   "n": "Palo Alto Networks",
-   "sector": "기술",
-   "ind": "Systems Software",
-   "cap": 379230000000.0
+   "cap": 402670000000.0
   },
   {
    "t": "KO",
    "n": "Coca-Cola Company (The)",
    "sector": "필수소비재",
    "ind": "Soft Drinks & Non-alcoholic Beverages",
-   "cap": 408040000000.0
+   "cap": 409460000000.0
   },
   {
-   "t": "HD",
-   "n": "Home Depot (The)",
-   "sector": "임의소비재",
-   "ind": "Home Improvement Retail",
-   "cap": 354110000000.0
+   "t": "PANW",
+   "n": "Palo Alto Networks",
+   "sector": "기술",
+   "ind": "Systems Software",
+   "cap": 360520000000.0
   },
   {
    "t": "GE",
    "n": "GE Aerospace",
    "sector": "산업재",
    "ind": "Aerospace & Defense",
-   "cap": 350860000000.0
+   "cap": 346170000000.0
   },
   {
    "t": "MRK",
    "n": "Merck & Co.",
    "sector": "헬스케어",
    "ind": "Pharmaceuticals",
-   "cap": 351910000000.0
+   "cap": 343850000000.0
+  },
+  {
+   "t": "HD",
+   "n": "Home Depot (The)",
+   "sector": "임의소비재",
+   "ind": "Home Improvement Retail",
+   "cap": 344410000000.0
   },
   {
    "t": "UNH",
    "n": "UnitedHealth Group",
    "sector": "헬스케어",
    "ind": "Managed Health Care",
-   "cap": 325230000000.0
-  },
-  {
-   "t": "INTC",
-   "n": "Intel",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 335160000000.0
+   "cap": 310040000000.0
   },
   {
    "t": "BAC",
    "n": "Bank of America",
    "sector": "금융",
    "ind": "Diversified Banks",
-   "cap": 327690000000.0
+   "cap": 312720000000.0
   },
   {
    "t": "PM",
    "n": "Philip Morris International",
    "sector": "필수소비재",
    "ind": "Tobacco",
-   "cap": 293110000000.0
+   "cap": 283540000000.0
   },
   {
    "t": "RTX",
    "n": "RTX Corporation",
    "sector": "산업재",
    "ind": "Aerospace & Defense",
-   "cap": 277300000000.0
+   "cap": 276260000000.0
   },
   {
-   "t": "CRWD",
-   "n": "CrowdStrike",
-   "sector": "기술",
-   "ind": "Systems Software",
-   "cap": 279930000000.0
-  },
-  {
-   "t": "CAT",
-   "n": "Caterpillar Inc.",
-   "sector": "산업재",
-   "ind": "Construction Machinery & Heavy Transportation Equipment",
-   "cap": 272540000000.00003
-  },
-  {
-   "t": "AMAT",
-   "n": "Applied Materials",
-   "sector": "기술",
-   "ind": "Semiconductor Materials & Equipment",
-   "cap": 273060000000.0
-  },
-  {
-   "t": "TXN",
-   "n": "Texas Instruments",
+   "t": "INTC",
+   "n": "Intel",
    "sector": "기술",
    "ind": "Semiconductors",
-   "cap": 269220000000.00003
-  },
-  {
-   "t": "LRCX",
-   "n": "Lam Research",
-   "sector": "기술",
-   "ind": "Semiconductor Materials & Equipment",
-   "cap": 263500000000.0
+   "cap": 283180000000.0
   },
   {
    "t": "IBM",
    "n": "IBM",
    "sector": "기술",
    "ind": "IT Consulting & Other Services",
-   "cap": 259600000000.00003
+   "cap": 263100000000.00003
   },
   {
    "t": "AMGN",
    "n": "Amgen",
    "sector": "헬스케어",
    "ind": "Biotechnology",
-   "cap": 258300000000.0
-  },
-  {
-   "t": "TMO",
-   "n": "Thermo Fisher Scientific",
-   "sector": "헬스케어",
-   "ind": "Life Sciences Tools & Services",
-   "cap": 257329999999.99997
+   "cap": 255130000000.0
   },
   {
    "t": "NFLX",
    "n": "Netflix",
    "sector": "커뮤니케이션",
    "ind": "Movies & Entertainment",
-   "cap": 245480000000.0
+   "cap": 246340000000.0
   },
   {
-   "t": "GS",
-   "n": "Goldman Sachs",
-   "sector": "금융",
-   "ind": "Investment Banking & Brokerage",
-   "cap": 252800000000.0
+   "t": "TMO",
+   "n": "Thermo Fisher Scientific",
+   "sector": "헬스케어",
+   "ind": "Life Sciences Tools & Services",
+   "cap": 249680000000.0
   },
   {
-   "t": "WFC",
-   "n": "Wells Fargo",
-   "sector": "금융",
-   "ind": "Diversified Banks",
-   "cap": 243330000000.0
+   "t": "TXN",
+   "n": "Texas Instruments",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 246530000000.0
+  },
+  {
+   "t": "CAT",
+   "n": "Caterpillar Inc.",
+   "sector": "산업재",
+   "ind": "Construction Machinery & Heavy Transportation Equipment",
+   "cap": 242400000000.0
+  },
+  {
+   "t": "CRWD",
+   "n": "CrowdStrike",
+   "sector": "기술",
+   "ind": "Systems Software",
+   "cap": 241750000000.0
+  },
+  {
+   "t": "AMAT",
+   "n": "Applied Materials",
+   "sector": "기술",
+   "ind": "Semiconductor Materials & Equipment",
+   "cap": 235620000000.0
   },
   {
    "t": "LIN",
    "n": "Linde plc",
    "sector": "소재",
    "ind": "Industrial Gases",
-   "cap": 242460000000.0
+   "cap": 233210000000.0
+  },
+  {
+   "t": "WFC",
+   "n": "Wells Fargo",
+   "sector": "금융",
+   "ind": "Diversified Banks",
+   "cap": 230570000000.0
+  },
+  {
+   "t": "GS",
+   "n": "Goldman Sachs",
+   "sector": "금융",
+   "ind": "Investment Banking & Brokerage",
+   "cap": 237210000000.0
   },
   {
    "t": "DIS",
    "n": "Walt Disney Company (The)",
    "sector": "커뮤니케이션",
    "ind": "Movies & Entertainment",
-   "cap": 221960000000.0
+   "cap": 226160000000.0
   },
   {
-   "t": "GEV",
-   "n": "GE Vernova",
-   "sector": "산업재",
-   "ind": "Heavy Electrical Equipment",
-   "cap": 221520000000.0
+   "t": "LRCX",
+   "n": "Lam Research",
+   "sector": "기술",
+   "ind": "Semiconductor Materials & Equipment",
+   "cap": 222190000000.0
   },
   {
    "t": "GILD",
    "n": "Gilead Sciences",
    "sector": "헬스케어",
    "ind": "Biotechnology",
-   "cap": 213090000000.0
-  },
-  {
-   "t": "ORCL",
-   "n": "Oracle Corporation",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 335750000000.0
-  },
-  {
-   "t": "ANET",
-   "n": "Arista Networks",
-   "sector": "기술",
-   "ind": "Communications Equipment",
-   "cap": 254130000000.0
-  },
-  {
-   "t": "MS",
-   "n": "Morgan Stanley",
-   "sector": "금융",
-   "ind": "Investment Banking & Brokerage",
-   "cap": 271550000000.0
-  },
-  {
-   "t": "APH",
-   "n": "Amphenol",
-   "sector": "기술",
-   "ind": "Electronic Components",
-   "cap": 202680000000.0
-  },
-  {
-   "t": "KLAC",
-   "n": "KLA Corporation",
-   "sector": "기술",
-   "ind": "Semiconductor Materials & Equipment",
-   "cap": 201030000000.0
+   "cap": 210100000000.0
   },
   {
    "t": "MCD",
    "n": "McDonald's",
    "sector": "임의소비재",
    "ind": "Restaurants",
-   "cap": 198330000000.0
-  },
-  {
-   "t": "C",
-   "n": "Citigroup",
-   "sector": "금융",
-   "ind": "Diversified Banks",
-   "cap": 194690000000.0
+   "cap": 199960000000.0
   },
   {
    "t": "VZ",
    "n": "Verizon",
    "sector": "커뮤니케이션",
    "ind": "Integrated Telecommunication Services",
-   "cap": 196580000000.0
+   "cap": 198980000000.0
+  },
+  {
+   "t": "ANET",
+   "n": "Arista Networks",
+   "sector": "기술",
+   "ind": "Communications Equipment",
+   "cap": 237610000000.0
+  },
+  {
+   "t": "MS",
+   "n": "Morgan Stanley",
+   "sector": "금융",
+   "ind": "Investment Banking & Brokerage",
+   "cap": 253790000000.0
+  },
+  {
+   "t": "ORCL",
+   "n": "Oracle Corporation",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 301670000000.0
+  },
+  {
+   "t": "GEV",
+   "n": "GE Vernova",
+   "sector": "산업재",
+   "ind": "Heavy Electrical Equipment",
+   "cap": 182120000000.0
   },
   {
    "t": "PEP",
    "n": "PepsiCo",
    "sector": "필수소비재",
    "ind": "Soft Drinks & Non-alcoholic Beverages",
-   "cap": 192310000000.0
+   "cap": 184950000000.0
   },
   {
-   "t": "NEE",
-   "n": "NextEra Energy",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 183390000000.0
+   "t": "C",
+   "n": "Citigroup",
+   "sector": "금융",
+   "ind": "Diversified Banks",
+   "cap": 180400000000.0
   },
   {
    "t": "WELL",
    "n": "Welltower",
    "sector": "부동산",
    "ind": "Health Care REITs",
-   "cap": 183950000000.0
+   "cap": 183960000000.0
   },
   {
-   "t": "QCOM",
-   "n": "Qualcomm",
+   "t": "APH",
+   "n": "Amphenol",
    "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 180860000000.0
-  },
-  {
-   "t": "UNP",
-   "n": "Union Pacific Corporation",
-   "sector": "산업재",
-   "ind": "Rail Transportation",
-   "cap": 179440000000.0
-  },
-  {
-   "t": "ADI",
-   "n": "Analog Devices",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 176610000000.0
+   "ind": "Electronic Components",
+   "cap": 180900000000.0
   },
   {
    "t": "ABT",
    "n": "Abbott Laboratories",
    "sector": "헬스케어",
    "ind": "Health Care Equipment",
-   "cap": 176850000000.0
+   "cap": 178700000000.0
   },
   {
-   "t": "DE",
-   "n": "Deere & Company",
+   "t": "KLAC",
+   "n": "KLA Corporation",
+   "sector": "기술",
+   "ind": "Semiconductor Materials & Equipment",
+   "cap": 177530000000.0
+  },
+  {
+   "t": "NEE",
+   "n": "NextEra Energy",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 172880000000.0
+  },
+  {
+   "t": "UNP",
+   "n": "Union Pacific Corporation",
    "sector": "산업재",
-   "ind": "Agricultural & Farm Machinery",
-   "cap": 179510000000.0
-  },
-  {
-   "t": "BLK",
-   "n": "BlackRock",
-   "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 187690000000.0
+   "ind": "Rail Transportation",
+   "cap": 169110000000.0
   },
   {
    "t": "COP",
    "n": "ConocoPhillips",
    "sector": "에너지",
    "ind": "Oil & Gas Exploration & Production",
-   "cap": 162580000000.0
+   "cap": 159850000000.0
   },
   {
-   "t": "AXP",
-   "n": "American Express",
-   "sector": "금융",
-   "ind": "Consumer Finance",
-   "cap": 209920000000.0
+   "t": "QCOM",
+   "n": "Qualcomm",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 162600000000.0
   },
   {
    "t": "PFE",
    "n": "Pfizer",
    "sector": "헬스케어",
    "ind": "Pharmaceuticals",
-   "cap": 161420000000.0
+   "cap": 159880000000.0
+  },
+  {
+   "t": "ADI",
+   "n": "Analog Devices",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 158260000000.0
+  },
+  {
+   "t": "AXP",
+   "n": "American Express",
+   "sector": "금융",
+   "ind": "Consumer Finance",
+   "cap": 202630000000.0
+  },
+  {
+   "t": "DE",
+   "n": "Deere & Company",
+   "sector": "산업재",
+   "ind": "Agricultural & Farm Machinery",
+   "cap": 171080000000.0
+  },
+  {
+   "t": "BLK",
+   "n": "BlackRock",
+   "sector": "금융",
+   "ind": "Asset Management & Custody Banks",
+   "cap": 176780000000.0
   },
   {
    "t": "T",
    "n": "AT&T",
    "sector": "커뮤니케이션",
    "ind": "Integrated Telecommunication Services",
-   "cap": 154200000000.0
-  },
-  {
-   "t": "ACN",
-   "n": "Accenture",
-   "sector": "기술",
-   "ind": "IT Consulting & Other Services",
-   "cap": 147510000000.0
-  },
-  {
-   "t": "TJX",
-   "n": "TJX Companies",
-   "sector": "임의소비재",
-   "ind": "Apparel Retail",
-   "cap": 150480000000.0
-  },
-  {
-   "t": "CRM",
-   "n": "Salesforce",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 150510000000.0
-  },
-  {
-   "t": "ISRG",
-   "n": "Intuitive Surgical",
-   "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 145240000000.0
+   "cap": 151370000000.0
   },
   {
    "t": "SCHW",
    "n": "Charles Schwab Corporation",
    "sector": "금융",
    "ind": "Investment Banking & Brokerage",
-   "cap": 156260000000.0
+   "cap": 159590000000.0
   },
   {
-   "t": "DHR",
-   "n": "Danaher Corporation",
-   "sector": "헬스케어",
-   "ind": "Life Sciences Tools & Services",
-   "cap": 160670000000.0
+   "t": "TJX",
+   "n": "TJX Companies",
+   "sector": "임의소비재",
+   "ind": "Apparel Retail",
+   "cap": 145530000000.0
   },
   {
-   "t": "MRVL",
-   "n": "Marvell Technology",
+   "t": "ACN",
+   "n": "Accenture",
    "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 141790000000.0
+   "ind": "IT Consulting & Other Services",
+   "cap": 141810000000.0
+  },
+  {
+   "t": "ISRG",
+   "n": "Intuitive Surgical",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 137150000000.0
   },
   {
    "t": "SPGI",
    "n": "S&P Global",
    "sector": "금융",
    "ind": "Financial Exchanges & Data",
-   "cap": 133660000000.0
+   "cap": 133530000000.0
   },
   {
-   "t": "ETN",
-   "n": "Eaton Corporation",
-   "sector": "산업재",
-   "ind": "Electrical Components & Equipment",
-   "cap": 138310000000.0
+   "t": "DHR",
+   "n": "Danaher Corporation",
+   "sector": "헬스케어",
+   "ind": "Life Sciences Tools & Services",
+   "cap": 156290000000.0
   },
   {
-   "t": "BA",
-   "n": "Boeing",
-   "sector": "산업재",
-   "ind": "Aerospace & Defense",
-   "cap": 137550000000.0
+   "t": "CRM",
+   "n": "Salesforce",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 134860000000.00002
   },
   {
    "t": "VRTX",
    "n": "Vertex Pharmaceuticals",
    "sector": "헬스케어",
    "ind": "Biotechnology",
-   "cap": 135070000000.0
-  },
-  {
-   "t": "LOW",
-   "n": "Lowe's",
-   "sector": "임의소비재",
-   "ind": "Home Improvement Retail",
-   "cap": 133570000000.0
-  },
-  {
-   "t": "UBER",
-   "n": "Uber",
-   "sector": "산업재",
-   "ind": "Passenger Ground Transportation",
-   "cap": 133419999999.99998
+   "cap": 133000000000.0
   },
   {
    "t": "PGR",
    "n": "Progressive Corporation",
    "sector": "금융",
    "ind": "Property & Casualty Insurance",
-   "cap": 132310000000.0
-  },
-  {
-   "t": "STX",
-   "n": "Seagate Technology",
-   "sector": "기술",
-   "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 133530000000.0
-  },
-  {
-   "t": "CB",
-   "n": "Chubb Limited",
-   "sector": "금융",
-   "ind": "Property & Casualty Insurance",
-   "cap": 142850000000.0
-  },
-  {
-   "t": "BMY",
-   "n": "Bristol Myers Squibb",
-   "sector": "헬스케어",
-   "ind": "Pharmaceuticals",
-   "cap": 129039999999.99998
+   "cap": 131710000000.00002
   },
   {
    "t": "MO",
    "n": "Altria",
    "sector": "필수소비재",
    "ind": "Tobacco",
-   "cap": 128300000000.00002
+   "cap": 128620000000.0
   },
   {
-   "t": "LMT",
-   "n": "Lockheed Martin",
-   "sector": "산업재",
-   "ind": "Aerospace & Defense",
-   "cap": 142830000000.0
+   "t": "CB",
+   "n": "Chubb Limited",
+   "sector": "금융",
+   "ind": "Property & Casualty Insurance",
+   "cap": 139970000000.0
   },
   {
-   "t": "ADP",
-   "n": "Automatic Data Processing",
-   "sector": "산업재",
-   "ind": "Human Resource & Employment Services",
-   "cap": 124430000000.0
-  },
-  {
-   "t": "SBUX",
-   "n": "Starbucks",
+   "t": "LOW",
+   "n": "Lowe's",
    "sector": "임의소비재",
-   "ind": "Restaurants",
-   "cap": 124730000000.0
+   "ind": "Home Improvement Retail",
+   "cap": 128139999999.99998
+  },
+  {
+   "t": "MRVL",
+   "n": "Marvell Technology",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 127490000000.0
   },
   {
    "t": "MCK",
    "n": "McKesson",
    "sector": "헬스케어",
    "ind": "Health Care Distributors",
-   "cap": 121790000000.0
+   "cap": 124880000000.0
   },
   {
-   "t": "PLD",
-   "n": "Prologis",
-   "sector": "부동산",
-   "ind": "Industrial REITs",
-   "cap": 124090000000.0
-  },
-  {
-   "t": "PH",
-   "n": "Parker Hannifin",
+   "t": "ADP",
+   "n": "Automatic Data Processing",
    "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 121130000000.0
+   "ind": "Human Resource & Employment Services",
+   "cap": 124890000000.0
   },
   {
-   "t": "WDC",
-   "n": "Western Digital",
-   "sector": "기술",
-   "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 123440000000.0
+   "t": "LMT",
+   "n": "Lockheed Martin",
+   "sector": "산업재",
+   "ind": "Aerospace & Defense",
+   "cap": 142840000000.0
   },
   {
-   "t": "SNDK",
-   "n": "Sandisk",
-   "sector": "기술",
-   "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 115110000000.0
+   "t": "BA",
+   "n": "Boeing",
+   "sector": "산업재",
+   "ind": "Aerospace & Defense",
+   "cap": 125240000000.0
   },
   {
-   "t": "NEM",
-   "n": "Newmont",
-   "sector": "소재",
-   "ind": "Gold",
-   "cap": 114900000000.0
-  },
-  {
-   "t": "CME",
-   "n": "CME Group",
-   "sector": "금융",
-   "ind": "Financial Exchanges & Data",
-   "cap": 113490000000.0
-  },
-  {
-   "t": "DELL",
-   "n": "Dell Technologies",
-   "sector": "기술",
-   "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 239180000000.0
-  },
-  {
-   "t": "MDT",
-   "n": "Medtronic",
+   "t": "BMY",
+   "n": "Bristol Myers Squibb",
    "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 114020000000.0
+   "ind": "Pharmaceuticals",
+   "cap": 124690000000.0
   },
   {
-   "t": "BKNG",
-   "n": "Booking Holdings",
+   "t": "ETN",
+   "n": "Eaton Corporation",
+   "sector": "산업재",
+   "ind": "Electrical Components & Equipment",
+   "cap": 124290000000.0
+  },
+  {
+   "t": "UBER",
+   "n": "Uber",
+   "sector": "산업재",
+   "ind": "Passenger Ground Transportation",
+   "cap": 123640000000.0
+  },
+  {
+   "t": "SBUX",
+   "n": "Starbucks",
    "sector": "임의소비재",
-   "ind": "Hotels, Resorts & Cruise Lines",
-   "cap": 110010000000.0
-  },
-  {
-   "t": "SO",
-   "n": "Southern Company",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 115790000000.0
-  },
-  {
-   "t": "COF",
-   "n": "Capital One",
-   "sector": "금융",
-   "ind": "Consumer Finance",
-   "cap": 107950000000.0
-  },
-  {
-   "t": "SYK",
-   "n": "Stryker Corporation",
-   "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 119400000000.0
-  },
-  {
-   "t": "CVS",
-   "n": "CVS Health",
-   "sector": "헬스케어",
-   "ind": "Health Care Services",
-   "cap": 109150000000.0
+   "ind": "Restaurants",
+   "cap": 118790000000.0
   },
   {
    "t": "APP",
    "n": "AppLovin",
    "sector": "커뮤니케이션",
    "ind": "Advertising",
-   "cap": 132800000000.00002
+   "cap": 145240000000.0
   },
   {
-   "t": "MPC",
-   "n": "Marathon Petroleum",
-   "sector": "에너지",
-   "ind": "Oil & Gas Refining & Marketing",
-   "cap": 102320000000.0
+   "t": "PLD",
+   "n": "Prologis",
+   "sector": "부동산",
+   "ind": "Industrial REITs",
+   "cap": 120800000000.0
   },
   {
-   "t": "VLO",
-   "n": "Valero Energy",
-   "sector": "에너지",
-   "ind": "Oil & Gas Refining & Marketing",
-   "cap": 99520000000.0
+   "t": "PH",
+   "n": "Parker Hannifin",
+   "sector": "산업재",
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 116540000000.0
   },
   {
-   "t": "DUK",
-   "n": "Duke Energy",
+   "t": "CME",
+   "n": "CME Group",
+   "sector": "금융",
+   "ind": "Financial Exchanges & Data",
+   "cap": 114690000000.0
+  },
+  {
+   "t": "STX",
+   "n": "Seagate Technology",
+   "sector": "기술",
+   "ind": "Technology Hardware, Storage & Peripherals",
+   "cap": 115830000000.0
+  },
+  {
+   "t": "BKNG",
+   "n": "Booking Holdings",
+   "sector": "임의소비재",
+   "ind": "Hotels, Resorts & Cruise Lines",
+   "cap": 112730000000.0
+  },
+  {
+   "t": "NEM",
+   "n": "Newmont",
+   "sector": "소재",
+   "ind": "Gold",
+   "cap": 110980000000.0
+  },
+  {
+   "t": "MDT",
+   "n": "Medtronic",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 110200000000.0
+  },
+  {
+   "t": "SO",
+   "n": "Southern Company",
    "sector": "유틸리티",
    "ind": "Electric Utilities",
-   "cap": 102410000000.0
+   "cap": 113120000000.0
   },
   {
-   "t": "PWR",
-   "n": "Quanta Services",
-   "sector": "산업재",
-   "ind": "Construction & Engineering",
-   "cap": 102500000000.0
-  },
-  {
-   "t": "MRSH",
-   "n": "Marsh McLennan",
-   "sector": "금융",
-   "ind": "Insurance Brokers",
-   "cap": 101510000000.0
+   "t": "WDC",
+   "n": "Western Digital",
+   "sector": "기술",
+   "ind": "Technology Hardware, Storage & Peripherals",
+   "cap": 111080000000.0
   },
   {
    "t": "FTNT",
    "n": "Fortinet",
    "sector": "기술",
    "ind": "Systems Software",
-   "cap": 120920000000.0
+   "cap": 125920000000.0
   },
   {
-   "t": "BNY",
-   "n": "BNY Mellon",
+   "t": "CVS",
+   "n": "CVS Health",
+   "sector": "헬스케어",
+   "ind": "Health Care Services",
+   "cap": 104980000000.0
+  },
+  {
+   "t": "COF",
+   "n": "Capital One",
    "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 99580000000.0
+   "ind": "Consumer Finance",
+   "cap": 102260000000.0
   },
   {
-   "t": "EQIX",
-   "n": "Equinix",
-   "sector": "부동산",
-   "ind": "Data Center REITs",
-   "cap": 100660000000.0
-  },
-  {
-   "t": "PSX",
-   "n": "Phillips 66",
-   "sector": "에너지",
-   "ind": "Oil & Gas Refining & Marketing",
-   "cap": 98000000000.0
+   "t": "SYK",
+   "n": "Stryker Corporation",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 112290000000.0
   },
   {
    "t": "ICE",
    "n": "Intercontinental Exchange",
    "sector": "금융",
    "ind": "Financial Exchanges & Data",
-   "cap": 98730000000.0
-  },
-  {
-   "t": "MMM",
-   "n": "3M",
-   "sector": "산업재",
-   "ind": "Industrial Conglomerates",
-   "cap": 98680000000.0
+   "cap": 101210000000.0
   },
   {
    "t": "REGN",
    "n": "Regeneron Pharmaceuticals",
    "sector": "헬스케어",
    "ind": "Biotechnology",
-   "cap": 100490000000.0
+   "cap": 103920000000.0
   },
   {
-   "t": "CSX",
-   "n": "CSX Corporation",
-   "sector": "산업재",
-   "ind": "Rail Transportation",
-   "cap": 97040000000.0
+   "t": "DUK",
+   "n": "Duke Energy",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 100650000000.0
   },
   {
-   "t": "TT",
-   "n": "Trane Technologies",
-   "sector": "산업재",
-   "ind": "Building Products",
-   "cap": 94900000000.0
+   "t": "MPC",
+   "n": "Marathon Petroleum",
+   "sector": "에너지",
+   "ind": "Oil & Gas Refining & Marketing",
+   "cap": 97540000000.0
+  },
+  {
+   "t": "SNDK",
+   "n": "Sandisk",
+   "sector": "기술",
+   "ind": "Technology Hardware, Storage & Peripherals",
+   "cap": 97250000000.0
+  },
+  {
+   "t": "DELL",
+   "n": "Dell Technologies",
+   "sector": "기술",
+   "ind": "Technology Hardware, Storage & Peripherals",
+   "cap": 205760000000.0
+  },
+  {
+   "t": "MRSH",
+   "n": "Marsh McLennan",
+   "sector": "금융",
+   "ind": "Insurance Brokers",
+   "cap": 99260000000.0
+  },
+  {
+   "t": "VLO",
+   "n": "Valero Energy",
+   "sector": "에너지",
+   "ind": "Oil & Gas Refining & Marketing",
+   "cap": 96230000000.0
+  },
+  {
+   "t": "PSX",
+   "n": "Phillips 66",
+   "sector": "에너지",
+   "ind": "Oil & Gas Refining & Marketing",
+   "cap": 95970000000.0
+  },
+  {
+   "t": "EQIX",
+   "n": "Equinix",
+   "sector": "부동산",
+   "ind": "Data Center REITs",
+   "cap": 96850000000.0
   },
   {
    "t": "GD",
    "n": "General Dynamics",
    "sector": "산업재",
    "ind": "Aerospace & Defense",
-   "cap": 100960000000.0
+   "cap": 101740000000.0
   },
   {
-   "t": "GLW",
-   "n": "Corning Inc.",
-   "sector": "기술",
-   "ind": "Electronic Components",
-   "cap": 103050000000.0
-  },
-  {
-   "t": "EMR",
-   "n": "Emerson Electric",
+   "t": "MMM",
+   "n": "3M",
    "sector": "산업재",
-   "ind": "Electrical Components & Equipment",
-   "cap": 92990000000.0
+   "ind": "Industrial Conglomerates",
+   "cap": 95320000000.0
   },
   {
-   "t": "MSI",
-   "n": "Motorola Solutions",
-   "sector": "기술",
-   "ind": "Communications Equipment",
-   "cap": 93520000000.0
-  },
-  {
-   "t": "BX",
-   "n": "Blackstone Inc.",
+   "t": "BNY",
+   "n": "BNY Mellon",
    "sector": "금융",
    "ind": "Asset Management & Custody Banks",
-   "cap": 154240000000.0
-  },
-  {
-   "t": "HWM",
-   "n": "Howmet Aerospace",
-   "sector": "산업재",
-   "ind": "Aerospace & Defense",
-   "cap": 92000000000.0
-  },
-  {
-   "t": "MRNA",
-   "n": "Moderna",
-   "sector": "헬스케어",
-   "ind": "Biotechnology",
-   "cap": 99520000000.0
-  },
-  {
-   "t": "NOW",
-   "n": "ServiceNow",
-   "sector": "기술",
-   "ind": "Systems Software",
-   "cap": 91080000000.0
-  },
-  {
-   "t": "MAR",
-   "n": "Marriott International",
-   "sector": "임의소비재",
-   "ind": "Hotels, Resorts & Cruise Lines",
-   "cap": 109190000000.0
-  },
-  {
-   "t": "WMB",
-   "n": "Williams Companies",
-   "sector": "에너지",
-   "ind": "Oil & Gas Storage & Transportation",
-   "cap": 92300000000.0
-  },
-  {
-   "t": "WM",
-   "n": "Waste Management",
-   "sector": "산업재",
-   "ind": "Environmental & Facilities Services",
-   "cap": 96280000000.0
-  },
-  {
-   "t": "JCI",
-   "n": "Johnson Controls",
-   "sector": "산업재",
-   "ind": "Building Products",
-   "cap": 88610000000.0
-  },
-  {
-   "t": "UPS",
-   "n": "United Parcel Service",
-   "sector": "산업재",
-   "ind": "Air Freight & Logistics",
-   "cap": 101440000000.0
-  },
-  {
-   "t": "USB",
-   "n": "U.S. Bancorp",
-   "sector": "금융",
-   "ind": "Diversified Banks",
-   "cap": 88720000000.0
+   "cap": 94100000000.0
   },
   {
    "t": "CMCSA",
    "n": "Comcast",
    "sector": "커뮤니케이션",
    "ind": "Cable & Satellite",
-   "cap": 88460000000.0
+   "cap": 93320000000.0
   },
   {
-   "t": "CEG",
-   "n": "Constellation Energy",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 92650000000.0
+   "t": "WM",
+   "n": "Waste Management",
+   "sector": "산업재",
+   "ind": "Environmental & Facilities Services",
+   "cap": 96410000000.0
   },
   {
-   "t": "ADBE",
-   "n": "Adobe Inc.",
+   "t": "MSI",
+   "n": "Motorola Solutions",
    "sector": "기술",
-   "ind": "Application Software",
-   "cap": 84770000000.0
+   "ind": "Communications Equipment",
+   "cap": 90050000000.0
   },
   {
-   "t": "PNC",
-   "n": "PNC Financial Services",
-   "sector": "금융",
-   "ind": "Diversified Banks",
-   "cap": 85060000000.0
+   "t": "MAR",
+   "n": "Marriott International",
+   "sector": "임의소비재",
+   "ind": "Hotels, Resorts & Cruise Lines",
+   "cap": 108480000000.0
   },
   {
-   "t": "MDLZ",
-   "n": "Mondelez International",
-   "sector": "필수소비재",
-   "ind": "Packaged Foods & Meats",
-   "cap": 84130000000.0
+   "t": "PWR",
+   "n": "Quanta Services",
+   "sector": "산업재",
+   "ind": "Construction & Engineering",
+   "cap": 90190000000.0
+  },
+  {
+   "t": "CSX",
+   "n": "CSX Corporation",
+   "sector": "산업재",
+   "ind": "Rail Transportation",
+   "cap": 88810000000.0
+  },
+  {
+   "t": "MRNA",
+   "n": "Moderna",
+   "sector": "헬스케어",
+   "ind": "Biotechnology",
+   "cap": 96580000000.0
+  },
+  {
+   "t": "HWM",
+   "n": "Howmet Aerospace",
+   "sector": "산업재",
+   "ind": "Aerospace & Defense",
+   "cap": 88280000000.0
   },
   {
    "t": "AMT",
    "n": "American Tower",
    "sector": "부동산",
    "ind": "Telecom Tower REITs",
-   "cap": 84300000000.0
+   "cap": 87200000000.0
   },
   {
-   "t": "CDNS",
-   "n": "Cadence Design Systems",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 84010000000.0
+   "t": "WMB",
+   "n": "Williams Companies",
+   "sector": "에너지",
+   "ind": "Oil & Gas Storage & Transportation",
+   "cap": 88990000000.0
   },
   {
-   "t": "ELV",
-   "n": "Elevance Health",
-   "sector": "헬스케어",
-   "ind": "Managed Health Care",
-   "cap": 83720000000.0
+   "t": "TT",
+   "n": "Trane Technologies",
+   "sector": "산업재",
+   "ind": "Building Products",
+   "cap": 86450000000.0
   },
   {
-   "t": "TRV",
-   "n": "Travelers Companies (The)",
-   "sector": "금융",
-   "ind": "Property & Casualty Insurance",
-   "cap": 82430000000.0
-  },
-  {
-   "t": "HLT",
-   "n": "Hilton Worldwide",
-   "sector": "임의소비재",
-   "ind": "Hotels, Resorts & Cruise Lines",
-   "cap": 82090000000.0
-  },
-  {
-   "t": "RCL",
-   "n": "Royal Caribbean Group",
-   "sector": "임의소비재",
-   "ind": "Hotels, Resorts & Cruise Lines",
-   "cap": 89090000000.0
-  },
-  {
-   "t": "SHW",
-   "n": "Sherwin-Williams",
-   "sector": "소재",
-   "ind": "Specialty Chemicals",
-   "cap": 86580000000.0
+   "t": "EMR",
+   "n": "Emerson Electric",
+   "sector": "산업재",
+   "ind": "Electrical Components & Equipment",
+   "cap": 83850000000.0
   },
   {
    "t": "SNPS",
    "n": "Synopsys",
    "sector": "기술",
    "ind": "Application Software",
-   "cap": 81630000000.0
+   "cap": 84280000000.0
   },
   {
-   "t": "TMUS",
-   "n": "T-Mobile US",
-   "sector": "커뮤니케이션",
-   "ind": "Wireless Telecommunication Services",
-   "cap": 178720000000.0
+   "t": "BX",
+   "n": "Blackstone Inc.",
+   "sector": "금융",
+   "ind": "Asset Management & Custody Banks",
+   "cap": 139810000000.0
   },
   {
-   "t": "TGT",
-   "n": "Target Corporation",
+   "t": "MDLZ",
+   "n": "Mondelez International",
    "sector": "필수소비재",
-   "ind": "Consumer Staples Merchandise Retail",
-   "cap": 79660000000.0
+   "ind": "Packaged Foods & Meats",
+   "cap": 82710000000.0
   },
   {
-   "t": "VRT",
-   "n": "Vertiv",
+   "t": "USB",
+   "n": "U.S. Bancorp",
+   "sector": "금융",
+   "ind": "Diversified Banks",
+   "cap": 83240000000.0
+  },
+  {
+   "t": "NOW",
+   "n": "ServiceNow",
+   "sector": "기술",
+   "ind": "Systems Software",
+   "cap": 82980000000.0
+  },
+  {
+   "t": "HLT",
+   "n": "Hilton Worldwide",
+   "sector": "임의소비재",
+   "ind": "Hotels, Resorts & Cruise Lines",
+   "cap": 81360000000.0
+  },
+  {
+   "t": "CDNS",
+   "n": "Cadence Design Systems",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 81580000000.0
+  },
+  {
+   "t": "ELV",
+   "n": "Elevance Health",
+   "sector": "헬스케어",
+   "ind": "Managed Health Care",
+   "cap": 81590000000.0
+  },
+  {
+   "t": "UPS",
+   "n": "United Parcel Service",
    "sector": "산업재",
-   "ind": "Electrical Components & Equipment",
-   "cap": 79150000000.0
+   "ind": "Air Freight & Logistics",
+   "cap": 93010000000.0
   },
   {
-   "t": "ECL",
-   "n": "Ecolab",
+   "t": "TRV",
+   "n": "Travelers Companies (The)",
+   "sector": "금융",
+   "ind": "Property & Casualty Insurance",
+   "cap": 80090000000.0
+  },
+  {
+   "t": "RCL",
+   "n": "Royal Caribbean Group",
+   "sector": "임의소비재",
+   "ind": "Hotels, Resorts & Cruise Lines",
+   "cap": 87320000000.0
+  },
+  {
+   "t": "ADBE",
+   "n": "Adobe Inc.",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 79400000000.0
+  },
+  {
+   "t": "JCI",
+   "n": "Johnson Controls",
+   "sector": "산업재",
+   "ind": "Building Products",
+   "cap": 80210000000.0
+  },
+  {
+   "t": "GLW",
+   "n": "Corning Inc.",
+   "sector": "기술",
+   "ind": "Electronic Components",
+   "cap": 87040000000.0
+  },
+  {
+   "t": "PNC",
+   "n": "PNC Financial Services",
+   "sector": "금융",
+   "ind": "Diversified Banks",
+   "cap": 79650000000.0
+  },
+  {
+   "t": "SHW",
+   "n": "Sherwin-Williams",
    "sector": "소재",
    "ind": "Specialty Chemicals",
-   "cap": 87590000000.0
-  },
-  {
-   "t": "EOG",
-   "n": "EOG Resources",
-   "sector": "에너지",
-   "ind": "Oil & Gas Exploration & Production",
-   "cap": 77640000000.0
+   "cap": 82780000000.0
   },
   {
    "t": "CL",
    "n": "Colgate-Palmolive",
    "sector": "필수소비재",
    "ind": "Household Products",
-   "cap": 78270000000.0
+   "cap": 78050000000.0
   },
   {
-   "t": "NOC",
-   "n": "Northrop Grumman",
-   "sector": "산업재",
-   "ind": "Aerospace & Defense",
-   "cap": 83200000000.0
+   "t": "TMUS",
+   "n": "T-Mobile US",
+   "sector": "커뮤니케이션",
+   "ind": "Wireless Telecommunication Services",
+   "cap": 171000000000.0
   },
   {
-   "t": "FCX",
-   "n": "Freeport-McMoRan",
-   "sector": "소재",
-   "ind": "Copper",
-   "cap": 77230000000.0
+   "t": "EOG",
+   "n": "EOG Resources",
+   "sector": "에너지",
+   "ind": "Oil & Gas Exploration & Production",
+   "cap": 76700000000.0
   },
   {
    "t": "ABNB",
    "n": "Airbnb",
    "sector": "임의소비재",
    "ind": "Hotels, Resorts & Cruise Lines",
-   "cap": 107040000000.0
+   "cap": 108150000000.0
   },
   {
-   "t": "NSC",
-   "n": "Norfolk Southern",
+   "t": "CEG",
+   "n": "Constellation Energy",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 81980000000.0
+  },
+  {
+   "t": "NOC",
+   "n": "Northrop Grumman",
    "sector": "산업재",
-   "ind": "Rail Transportation",
-   "cap": 75970000000.0
-  },
-  {
-   "t": "CTAS",
-   "n": "Cintas",
-   "sector": "산업재",
-   "ind": "Diversified Support Services",
-   "cap": 86720000000.0
-  },
-  {
-   "t": "HON",
-   "n": "Honeywell Technologies",
-   "sector": "산업재",
-   "ind": "Industrial Conglomerates",
-   "cap": 75320000000.0
-  },
-  {
-   "t": "SPG",
-   "n": "Simon Property Group",
-   "sector": "부동산",
-   "ind": "Retail REITs",
-   "cap": 87200000000.0
+   "ind": "Aerospace & Defense",
+   "cap": 81540000000.0
   },
   {
    "t": "INTU",
    "n": "Intuit",
    "sector": "기술",
    "ind": "Application Software",
-   "cap": 71800000000.0
+   "cap": 73590000000.0
   },
   {
-   "t": "ITW",
-   "n": "Illinois Tool Works",
+   "t": "CTAS",
+   "n": "Cintas",
    "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 81180000000.0
+   "ind": "Diversified Support Services",
+   "cap": 87480000000.0
   },
   {
-   "t": "AJG",
-   "n": "Arthur J. Gallagher & Co.",
-   "sector": "금융",
-   "ind": "Insurance Brokers",
-   "cap": 73780000000.0
+   "t": "ECL",
+   "n": "Ecolab",
+   "sector": "소재",
+   "ind": "Specialty Chemicals",
+   "cap": 84140000000.0
+  },
+  {
+   "t": "TGT",
+   "n": "Target Corporation",
+   "sector": "필수소비재",
+   "ind": "Consumer Staples Merchandise Retail",
+   "cap": 74700000000.0
+  },
+  {
+   "t": "FCX",
+   "n": "Freeport-McMoRan",
+   "sector": "소재",
+   "ind": "Copper",
+   "cap": 73700000000.0
   },
   {
    "t": "ORLY",
    "n": "O'Reilly Automotive",
    "sector": "임의소비재",
    "ind": "Automotive Retail",
-   "cap": 72870000000.0
+   "cap": 72950000000.0
   },
   {
-   "t": "SLB",
-   "n": "Schlumberger",
-   "sector": "에너지",
-   "ind": "Oil & Gas Equipment & Services",
-   "cap": 72550000000.0
+   "t": "SPG",
+   "n": "Simon Property Group",
+   "sector": "부동산",
+   "ind": "Retail REITs",
+   "cap": 85540000000.0
   },
   {
-   "t": "URI",
-   "n": "United Rentals",
+   "t": "NSC",
+   "n": "Norfolk Southern",
    "sector": "산업재",
-   "ind": "Trading Companies & Distributors",
-   "cap": 72380000000.0
+   "ind": "Rail Transportation",
+   "cap": 72170000000.0
   },
   {
-   "t": "NXPI",
-   "n": "NXP Semiconductors",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 72290000000.0
-  },
-  {
-   "t": "MCO",
-   "n": "Moody's Corporation",
-   "sector": "금융",
-   "ind": "Financial Exchanges & Data",
-   "cap": 83500000000.0
-  },
-  {
-   "t": "APD",
-   "n": "Air Products",
-   "sector": "소재",
-   "ind": "Industrial Gases",
-   "cap": 72070000000.0
-  },
-  {
-   "t": "MPWR",
-   "n": "Monolithic Power Systems",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 71110000000.0
-  },
-  {
-   "t": "FDX",
-   "n": "FedEx",
+   "t": "HON",
+   "n": "Honeywell Technologies",
    "sector": "산업재",
-   "ind": "Air Freight & Logistics",
-   "cap": 76090000000.0
+   "ind": "Industrial Conglomerates",
+   "cap": 72090000000.0
   },
   {
    "t": "GM",
    "n": "General Motors",
    "sector": "임의소비재",
    "ind": "Automobile Manufacturers",
-   "cap": 68820000000.0
+   "cap": 68940000000.0
   },
   {
-   "t": "CI",
-   "n": "Cigna",
-   "sector": "헬스케어",
-   "ind": "Health Care Services",
-   "cap": 70940000000.0
+   "t": "ITW",
+   "n": "Illinois Tool Works",
+   "sector": "산업재",
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 78430000000.0
   },
   {
-   "t": "AON",
-   "n": "Aon plc",
+   "t": "AJG",
+   "n": "Arthur J. Gallagher & Co.",
    "sector": "금융",
    "ind": "Insurance Brokers",
-   "cap": 71050000000.0
+   "cap": 71450000000.0
   },
   {
-   "t": "AEP",
-   "n": "American Electric Power",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 70950000000.0
+   "t": "MCO",
+   "n": "Moody's Corporation",
+   "sector": "금융",
+   "ind": "Financial Exchanges & Data",
+   "cap": 82100000000.0
   },
   {
    "t": "HCA",
    "n": "HCA Healthcare",
    "sector": "헬스케어",
    "ind": "Health Care Facilities",
-   "cap": 96490000000.0
+   "cap": 99670000000.0
+  },
+  {
+   "t": "CI",
+   "n": "Cigna",
+   "sector": "헬스케어",
+   "ind": "Health Care Services",
+   "cap": 69900000000.0
   },
   {
    "t": "TDG",
    "n": "TransDigm Group",
    "sector": "산업재",
    "ind": "Aerospace & Defense",
-   "cap": 66550000000.0
+   "cap": 68880000000.0
+  },
+  {
+   "t": "SLB",
+   "n": "Schlumberger",
+   "sector": "에너지",
+   "ind": "Oil & Gas Equipment & Services",
+   "cap": 68750000000.0
   },
   {
    "t": "COR",
    "n": "Cencora",
    "sector": "헬스케어",
    "ind": "Health Care Distributors",
-   "cap": 67050000000.0
+   "cap": 68290000000.00001
   },
   {
-   "t": "KMB",
-   "n": "Kimberly-Clark",
-   "sector": "필수소비재",
-   "ind": "Household Products",
-   "cap": 67230000000.00001
+   "t": "AON",
+   "n": "Aon plc",
+   "sector": "금융",
+   "ind": "Insurance Brokers",
+   "cap": 68209999999.99999
   },
   {
-   "t": "BE",
-   "n": "Bloom Energy",
+   "t": "AEP",
+   "n": "American Electric Power",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 67560000000.0
+  },
+  {
+   "t": "APD",
+   "n": "Air Products",
+   "sector": "소재",
+   "ind": "Industrial Gases",
+   "cap": 66330000000.0
+  },
+  {
+   "t": "FDX",
+   "n": "FedEx",
    "sector": "산업재",
-   "ind": "Electrical Components & Equipment",
-   "cap": 67170000000.0
-  },
-  {
-   "t": "KKR",
-   "n": "KKR & Co.",
-   "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 86320000000.0
-  },
-  {
-   "t": "ALL",
-   "n": "Allstate",
-   "sector": "금융",
-   "ind": "Property & Casualty Insurance",
-   "cap": 65040000000.00001
-  },
-  {
-   "t": "ROST",
-   "n": "Ross Stores",
-   "sector": "임의소비재",
-   "ind": "Apparel Retail",
-   "cap": 66069999999.99999
-  },
-  {
-   "t": "DASH",
-   "n": "DoorDash",
-   "sector": "임의소비재",
-   "ind": "Specialized Consumer Services",
-   "cap": 76090000000.0
-  },
-  {
-   "t": "KMI",
-   "n": "Kinder Morgan",
-   "sector": "에너지",
-   "ind": "Oil & Gas Storage & Transportation",
-   "cap": 73760000000.0
+   "ind": "Air Freight & Logistics",
+   "cap": 70260000000.0
   },
   {
    "t": "TRGP",
    "n": "Targa Resources",
    "sector": "에너지",
    "ind": "Oil & Gas Storage & Transportation",
-   "cap": 65030000000.0
+   "cap": 65970000000.0
   },
   {
-   "t": "CRH",
-   "n": "CRH plc",
-   "sector": "소재",
-   "ind": "Construction Materials",
-   "cap": 64150000000.00001
+   "t": "ALL",
+   "n": "Allstate",
+   "sector": "금융",
+   "ind": "Property & Casualty Insurance",
+   "cap": 64470000000.0
   },
   {
-   "t": "BSX",
-   "n": "Boston Scientific",
-   "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 63920000000.0
-  },
-  {
-   "t": "DDOG",
-   "n": "Datadog",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 68790000000.0
-  },
-  {
-   "t": "HPE",
-   "n": "Hewlett Packard Enterprise",
-   "sector": "기술",
-   "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 63180000000.0
-  },
-  {
-   "t": "CMI",
-   "n": "Cummins",
+   "t": "VRT",
+   "n": "Vertiv",
    "sector": "산업재",
-   "ind": "Construction Machinery & Heavy Transportation Equipment",
-   "cap": 62580000000.0
+   "ind": "Electrical Components & Equipment",
+   "cap": 65640000000.0
   },
   {
-   "t": "GWW",
-   "n": "W. W. Grainger",
+   "t": "URI",
+   "n": "United Rentals",
    "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 67830000000.0
+   "ind": "Trading Companies & Distributors",
+   "cap": 64940000000.0
   },
   {
-   "t": "MNST",
-   "n": "Monster Beverage",
+   "t": "KMB",
+   "n": "Kimberly-Clark",
    "sector": "필수소비재",
-   "ind": "Soft Drinks & Non-alcoholic Beverages",
-   "cap": 85660000000.0
+   "ind": "Household Products",
+   "cap": 63680000000.0
   },
   {
-   "t": "TEL",
-   "n": "TE Connectivity",
+   "t": "MPWR",
+   "n": "Monolithic Power Systems",
    "sector": "기술",
-   "ind": "Electronic Manufacturing Services",
-   "cap": 62040000000.0
+   "ind": "Semiconductors",
+   "cap": 62880000000.0
+  },
+  {
+   "t": "NXPI",
+   "n": "NXP Semiconductors",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 63330000000.0
+  },
+  {
+   "t": "KMI",
+   "n": "Kinder Morgan",
+   "sector": "에너지",
+   "ind": "Oil & Gas Storage & Transportation",
+   "cap": 71350000000.0
+  },
+  {
+   "t": "DASH",
+   "n": "DoorDash",
+   "sector": "임의소비재",
+   "ind": "Specialized Consumer Services",
+   "cap": 72540000000.0
   },
   {
    "t": "CAH",
    "n": "Cardinal Health",
    "sector": "헬스케어",
    "ind": "Health Care Distributors",
-   "cap": 62000000000.0
+   "cap": 61910000000.0
   },
   {
-   "t": "FAST",
-   "n": "Fastenal",
+   "t": "GWW",
+   "n": "W. W. Grainger",
    "sector": "산업재",
-   "ind": "Trading Companies & Distributors",
-   "cap": 61510000000.0
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 66879999999.99999
   },
   {
-   "t": "D",
-   "n": "Dominion Energy",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 61420000000.0
+   "t": "BSX",
+   "n": "Boston Scientific",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 61920000000.0
+  },
+  {
+   "t": "MNST",
+   "n": "Monster Beverage",
+   "sector": "필수소비재",
+   "ind": "Soft Drinks & Non-alcoholic Beverages",
+   "cap": 83820000000.0
+  },
+  {
+   "t": "ROST",
+   "n": "Ross Stores",
+   "sector": "임의소비재",
+   "ind": "Apparel Retail",
+   "cap": 60420000000.0
   },
   {
    "t": "EW",
    "n": "Edwards Lifesciences",
    "sector": "헬스케어",
    "ind": "Health Care Equipment",
-   "cap": 60350000000.0
+   "cap": 60410000000.0
   },
   {
-   "t": "DLR",
-   "n": "Digital Realty",
-   "sector": "부동산",
-   "ind": "Data Center REITs",
-   "cap": 65930000000.00001
+   "t": "KKR",
+   "n": "KKR & Co.",
+   "sector": "금융",
+   "ind": "Asset Management & Custody Banks",
+   "cap": 78490000000.0
   },
   {
-   "t": "NUE",
-   "n": "Nucor",
+   "t": "CRH",
+   "n": "CRH plc",
    "sector": "소재",
-   "ind": "Steel",
-   "cap": 59140000000.0
-  },
-  {
-   "t": "PCAR",
-   "n": "Paccar",
-   "sector": "산업재",
-   "ind": "Construction Machinery & Heavy Transportation Equipment",
+   "ind": "Construction Materials",
    "cap": 59550000000.0
   },
   {
-   "t": "APO",
-   "n": "Apollo Global Management",
-   "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 73380000000.0
+   "t": "FAST",
+   "n": "Fastenal",
+   "sector": "산업재",
+   "ind": "Trading Companies & Distributors",
+   "cap": 59300000000.0
   },
   {
-   "t": "BDX",
-   "n": "Becton Dickinson",
-   "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 58320000000.0
+   "t": "DDOG",
+   "n": "Datadog",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 62970000000.0
   },
   {
-   "t": "HOOD",
-   "n": "Robinhood Markets",
-   "sector": "금융",
-   "ind": "Investment Banking & Brokerage",
-   "cap": 65920000000.0
+   "t": "CMI",
+   "n": "Cummins",
+   "sector": "산업재",
+   "ind": "Construction Machinery & Heavy Transportation Equipment",
+   "cap": 57930000000.0
+  },
+  {
+   "t": "HPE",
+   "n": "Hewlett Packard Enterprise",
+   "sector": "기술",
+   "ind": "Technology Hardware, Storage & Peripherals",
+   "cap": 57590000000.0
   },
   {
    "t": "OKE",
    "n": "Oneok",
    "sector": "에너지",
    "ind": "Oil & Gas Storage & Transportation",
-   "cap": 57140000000.0
+   "cap": 58100000000.0
   },
   {
-   "t": "TFC",
-   "n": "Truist Financial",
-   "sector": "금융",
-   "ind": "Diversified Banks",
-   "cap": 55610000000.0
+   "t": "D",
+   "n": "Dominion Energy",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 57760000000.0
   },
   {
-   "t": "O",
-   "n": "Realty Income",
+   "t": "TEL",
+   "n": "TE Connectivity",
+   "sector": "기술",
+   "ind": "Electronic Manufacturing Services",
+   "cap": 57040000000.0
+  },
+  {
+   "t": "NUE",
+   "n": "Nucor",
+   "sector": "소재",
+   "ind": "Steel",
+   "cap": 56900000000.0
+  },
+  {
+   "t": "DLR",
+   "n": "Digital Realty",
    "sector": "부동산",
-   "ind": "Retail REITs",
-   "cap": 56840000000.0
+   "ind": "Data Center REITs",
+   "cap": 62290000000.0
   },
   {
-   "t": "PSA",
-   "n": "Public Storage",
-   "sector": "부동산",
-   "ind": "Self-Storage REITs",
-   "cap": 65050000000.0
+   "t": "PCAR",
+   "n": "Paccar",
+   "sector": "산업재",
+   "ind": "Construction Machinery & Heavy Transportation Equipment",
+   "cap": 56200000000.0
+  },
+  {
+   "t": "BDX",
+   "n": "Becton Dickinson",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 55660000000.0
   },
   {
    "t": "IDXX",
    "n": "Idexx Laboratories",
    "sector": "헬스케어",
    "ind": "Health Care Equipment",
-   "cap": 56100000000.0
+   "cap": 55750000000.0
   },
   {
-   "t": "AME",
-   "n": "Ametek",
-   "sector": "산업재",
-   "ind": "Electrical Components & Equipment",
-   "cap": 55740000000.0
+   "t": "PSA",
+   "n": "Public Storage",
+   "sector": "부동산",
+   "ind": "Self-Storage REITs",
+   "cap": 64190000000.0
+  },
+  {
+   "t": "O",
+   "n": "Realty Income",
+   "sector": "부동산",
+   "ind": "Retail REITs",
+   "cap": 55880000000.0
+  },
+  {
+   "t": "HOOD",
+   "n": "Robinhood Markets",
+   "sector": "금융",
+   "ind": "Investment Banking & Brokerage",
+   "cap": 62310000000.0
   },
   {
    "t": "AFL",
    "n": "Aflac",
    "sector": "금융",
    "ind": "Life & Health Insurance",
-   "cap": 61090000000.0
-  },
-  {
-   "t": "HONA",
-   "n": "Honeywell Aerospace",
-   "sector": "산업재",
-   "ind": "Aerospace & Defense",
-   "cap": 54610000000.0
-  },
-  {
-   "t": "LITE",
-   "n": "Lumentum",
-   "sector": "기술",
-   "ind": "Communications Equipment",
-   "cap": 55560000000.0
-  },
-  {
-   "t": "SRE",
-   "n": "Sempra",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 53510000000.0
-  },
-  {
-   "t": "COHR",
-   "n": "Coherent Corp.",
-   "sector": "기술",
-   "ind": "Electronic Components",
-   "cap": 53190000000.0
-  },
-  {
-   "t": "MET",
-   "n": "MetLife",
-   "sector": "금융",
-   "ind": "Life & Health Insurance",
-   "cap": 62520000000.0
-  },
-  {
-   "t": "HUM",
-   "n": "Humana",
-   "sector": "헬스케어",
-   "ind": "Managed Health Care",
-   "cap": 51850000000.0
-  },
-  {
-   "t": "KEYS",
-   "n": "Keysight Technologies",
-   "sector": "기술",
-   "ind": "Electronic Equipment & Instruments",
-   "cap": 51480000000.0
-  },
-  {
-   "t": "XEL",
-   "n": "Xcel Energy",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 52900000000.0
-  },
-  {
-   "t": "AZO",
-   "n": "AutoZone",
-   "sector": "임의소비재",
-   "ind": "Automotive Retail",
-   "cap": 50800000000.0
-  },
-  {
-   "t": "ETR",
-   "n": "Entergy",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 52620000000.0
-  },
-  {
-   "t": "A",
-   "n": "Agilent Technologies",
-   "sector": "헬스케어",
-   "ind": "Life Sciences Tools & Services",
-   "cap": 51220000000.0
+   "cap": 59240000000.0
   },
   {
    "t": "CVNA",
    "n": "Carvana",
    "sector": "임의소비재",
    "ind": "Automotive Retail",
-   "cap": 79270000000.0
+   "cap": 82870000000.0
   },
   {
-   "t": "WAB",
-   "n": "Wabtec",
+   "t": "BE",
+   "n": "Bloom Energy",
    "sector": "산업재",
-   "ind": "Construction Machinery & Heavy Transportation Equipment",
-   "cap": 50670000000.0
+   "ind": "Electrical Components & Equipment",
+   "cap": 53310000000.0
   },
   {
-   "t": "FERG",
-   "n": "Ferguson Enterprises",
-   "sector": "산업재",
-   "ind": "Trading Companies & Distributors",
-   "cap": 50470000000.0
+   "t": "APO",
+   "n": "Apollo Global Management",
+   "sector": "금융",
+   "ind": "Asset Management & Custody Banks",
+   "cap": 66269999999.99999
   },
   {
-   "t": "LHX",
-   "n": "L3Harris",
+   "t": "TFC",
+   "n": "Truist Financial",
+   "sector": "금융",
+   "ind": "Diversified Banks",
+   "cap": 51450000000.0
+  },
+  {
+   "t": "HONA",
+   "n": "Honeywell Aerospace",
    "sector": "산업재",
    "ind": "Aerospace & Defense",
-   "cap": 50240000000.0
+   "cap": 51870000000.0
   },
   {
-   "t": "ADSK",
-   "n": "Autodesk",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 49320000000.0
+   "t": "AZO",
+   "n": "AutoZone",
+   "sector": "임의소비재",
+   "ind": "Automotive Retail",
+   "cap": 50380000000.0
   },
   {
-   "t": "DAL",
-   "n": "Delta Air Lines",
+   "t": "SRE",
+   "n": "Sempra",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 51600000000.0
+  },
+  {
+   "t": "AME",
+   "n": "Ametek",
    "sector": "산업재",
-   "ind": "Passenger Airlines",
-   "cap": 54970000000.0
+   "ind": "Electrical Components & Equipment",
+   "cap": 51460000000.0
   },
   {
-   "t": "KDP",
-   "n": "Keurig Dr Pepper",
-   "sector": "필수소비재",
-   "ind": "Soft Drinks & Non-alcoholic Beverages",
-   "cap": 49950000000.0
+   "t": "HUM",
+   "n": "Humana",
+   "sector": "헬스케어",
+   "ind": "Managed Health Care",
+   "cap": 51070000000.0
   },
   {
-   "t": "PYPL",
-   "n": "PayPal",
-   "sector": "금융",
-   "ind": "Transaction & Payment Processing Services",
-   "cap": 48200000000.0
-  },
-  {
-   "t": "NDAQ",
-   "n": "Nasdaq, Inc.",
-   "sector": "금융",
-   "ind": "Financial Exchanges & Data",
-   "cap": 61920000000.0
-  },
-  {
-   "t": "BKR",
-   "n": "Baker Hughes",
-   "sector": "에너지",
-   "ind": "Oil & Gas Equipment & Services",
-   "cap": 49070000000.0
+   "t": "A",
+   "n": "Agilent Technologies",
+   "sector": "헬스케어",
+   "ind": "Life Sciences Tools & Services",
+   "cap": 49780000000.0
   },
   {
    "t": "CMG",
    "n": "Chipotle Mexican Grill",
    "sector": "임의소비재",
    "ind": "Restaurants",
-   "cap": 48830000000.0
+   "cap": 49840000000.0
+  },
+  {
+   "t": "NDAQ",
+   "n": "Nasdaq, Inc.",
+   "sector": "금융",
+   "ind": "Financial Exchanges & Data",
+   "cap": 62250000000.0
+  },
+  {
+   "t": "LHX",
+   "n": "L3Harris",
+   "sector": "산업재",
+   "ind": "Aerospace & Defense",
+   "cap": 49350000000.0
+  },
+  {
+   "t": "KEYS",
+   "n": "Keysight Technologies",
+   "sector": "기술",
+   "ind": "Electronic Equipment & Instruments",
+   "cap": 48890000000.0
+  },
+  {
+   "t": "LITE",
+   "n": "Lumentum",
+   "sector": "기술",
+   "ind": "Communications Equipment",
+   "cap": 50110000000.0
+  },
+  {
+   "t": "ETR",
+   "n": "Entergy",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 49930000000.0
+  },
+  {
+   "t": "MET",
+   "n": "MetLife",
+   "sector": "금융",
+   "ind": "Life & Health Insurance",
+   "cap": 57540000000.0
+  },
+  {
+   "t": "XEL",
+   "n": "Xcel Energy",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 50000000000.0
+  },
+  {
+   "t": "ADSK",
+   "n": "Autodesk",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 48040000000.0
   },
   {
    "t": "RSG",
    "n": "Republic Services",
    "sector": "산업재",
    "ind": "Environmental & Facilities Services",
-   "cap": 75310000000.0
+   "cap": 75120000000.0
   },
   {
-   "t": "ROP",
-   "n": "Roper Technologies",
-   "sector": "기술",
-   "ind": "Electronic Equipment & Instruments",
-   "cap": 48080000000.0
+   "t": "DAL",
+   "n": "Delta Air Lines",
+   "sector": "산업재",
+   "ind": "Passenger Airlines",
+   "cap": 52450000000.0
   },
   {
-   "t": "GRMN",
-   "n": "Garmin",
-   "sector": "임의소비재",
-   "ind": "Consumer Electronics",
-   "cap": 55730000000.0
-  },
-  {
-   "t": "EXC",
-   "n": "Exelon",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 47870000000.0
+   "t": "WAB",
+   "n": "Wabtec",
+   "sector": "산업재",
+   "ind": "Construction Machinery & Heavy Transportation Equipment",
+   "cap": 47290000000.0
   },
   {
    "t": "DVN",
    "n": "Devon Energy",
    "sector": "에너지",
    "ind": "Oil & Gas Exploration & Production",
-   "cap": 49490000000.0
+   "cap": 49100000000.0
   },
   {
-   "t": "MSCI",
-   "n": "MSCI",
-   "sector": "금융",
-   "ind": "Financial Exchanges & Data",
-   "cap": 46920000000.0
-  },
-  {
-   "t": "VYLR",
-   "n": "Vylor",
-   "sector": "필수소비재",
-   "ind": "Agricultural Products & Services",
-   "cap": 47730000000.0
-  },
-  {
-   "t": "WAT",
-   "n": "Waters Corporation",
-   "sector": "헬스케어",
-   "ind": "Life Sciences Tools & Services",
-   "cap": 47580000000.0
+   "t": "FERG",
+   "n": "Ferguson Enterprises",
+   "sector": "산업재",
+   "ind": "Trading Companies & Distributors",
+   "cap": 47320000000.0
   },
   {
    "t": "VMRK",
    "n": "Vivmark Residential",
    "sector": "부동산",
    "ind": "Multi-Family Residential REITs",
-   "cap": 50700000000.0
+   "cap": 50950000000.0
   },
   {
-   "t": "CARR",
-   "n": "Carrier Global",
-   "sector": "산업재",
-   "ind": "Building Products",
-   "cap": 46180000000.0
+   "t": "COHR",
+   "n": "Coherent Corp.",
+   "sector": "기술",
+   "ind": "Electronic Components",
+   "cap": 47110000000.0
   },
   {
-   "t": "VTR",
-   "n": "Ventas",
-   "sector": "부동산",
-   "ind": "Health Care REITs",
-   "cap": 47310000000.0
+   "t": "KDP",
+   "n": "Keurig Dr Pepper",
+   "sector": "필수소비재",
+   "ind": "Soft Drinks & Non-alcoholic Beverages",
+   "cap": 47240000000.0
+  },
+  {
+   "t": "MSCI",
+   "n": "MSCI",
+   "sector": "금융",
+   "ind": "Financial Exchanges & Data",
+   "cap": 46270000000.0
+  },
+  {
+   "t": "ROP",
+   "n": "Roper Technologies",
+   "sector": "기술",
+   "ind": "Electronic Equipment & Instruments",
+   "cap": 46800000000.0
+  },
+  {
+   "t": "PYPL",
+   "n": "PayPal",
+   "sector": "금융",
+   "ind": "Transaction & Payment Processing Services",
+   "cap": 45320000000.0
+  },
+  {
+   "t": "BKR",
+   "n": "Baker Hughes",
+   "sector": "에너지",
+   "ind": "Oil & Gas Equipment & Services",
+   "cap": 46400000000.0
+  },
+  {
+   "t": "GRMN",
+   "n": "Garmin",
+   "sector": "임의소비재",
+   "ind": "Consumer Electronics",
+   "cap": 53550000000.0
+  },
+  {
+   "t": "EXC",
+   "n": "Exelon",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 45990000000.0
+  },
+  {
+   "t": "VYLR",
+   "n": "Vylor",
+   "sector": "필수소비재",
+   "ind": "Agricultural Products & Services",
+   "cap": 46000000000.0
   },
   {
    "t": "YUM",
    "n": "Yum! Brands",
    "sector": "임의소비재",
    "ind": "Restaurants",
-   "cap": 44780000000.0
+   "cap": 45060000000.0
   },
   {
-   "t": "BIIB",
-   "n": "Biogen",
+   "t": "VTR",
+   "n": "Ventas",
+   "sector": "부동산",
+   "ind": "Health Care REITs",
+   "cap": 46920000000.0
+  },
+  {
+   "t": "WAT",
+   "n": "Waters Corporation",
    "sector": "헬스케어",
-   "ind": "Biotechnology",
-   "cap": 45570000000.0
-  },
-  {
-   "t": "FITB",
-   "n": "Fifth Third Bancorp",
-   "sector": "금융",
-   "ind": "Regional Banks",
-   "cap": 44970000000.0
-  },
-  {
-   "t": "ROK",
-   "n": "Rockwell Automation",
-   "sector": "산업재",
-   "ind": "Electrical Components & Equipment",
-   "cap": 44660000000.0
-  },
-  {
-   "t": "STT",
-   "n": "State Street Corporation",
-   "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 44690000000.0
-  },
-  {
-   "t": "ED",
-   "n": "Consolidated Edison",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 44690000000.0
+   "ind": "Life Sciences Tools & Services",
+   "cap": 44840000000.0
   },
   {
    "t": "F",
    "n": "Ford Motor Company",
    "sector": "임의소비재",
    "ind": "Automobile Manufacturers",
-   "cap": 45200000000.0
+   "cap": 45560000000.0
   },
   {
-   "t": "FIX",
-   "n": "Comfort Systems USA",
+   "t": "BIIB",
+   "n": "Biogen",
+   "sector": "헬스케어",
+   "ind": "Biotechnology",
+   "cap": 44550000000.0
+  },
+  {
+   "t": "ED",
+   "n": "Consolidated Edison",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 44090000000.0
+  },
+  {
+   "t": "FITB",
+   "n": "Fifth Third Bancorp",
+   "sector": "금융",
+   "ind": "Regional Banks",
+   "cap": 42520000000.0
+  },
+  {
+   "t": "STT",
+   "n": "State Street Corporation",
+   "sector": "금융",
+   "ind": "Asset Management & Custody Banks",
+   "cap": 42330000000.0
+  },
+  {
+   "t": "ROK",
+   "n": "Rockwell Automation",
    "sector": "산업재",
-   "ind": "Construction & Engineering",
-   "cap": 43680000000.0
+   "ind": "Electrical Components & Equipment",
+   "cap": 42190000000.0
+  },
+  {
+   "t": "CARR",
+   "n": "Carrier Global",
+   "sector": "산업재",
+   "ind": "Building Products",
+   "cap": 41890000000.0
   },
   {
    "t": "AMP",
    "n": "Ameriprise Financial",
    "sector": "금융",
    "ind": "Asset Management & Custody Banks",
-   "cap": 43320000000.0
-  },
-  {
-   "t": "NKE",
-   "n": "Nike, Inc.",
-   "sector": "임의소비재",
-   "ind": "Apparel, Accessories & Luxury Goods",
-   "cap": 53580000000.0
-  },
-  {
-   "t": "EBAY",
-   "n": "eBay Inc.",
-   "sector": "임의소비재",
-   "ind": "Broadline Retail",
-   "cap": 47140000000.0
+   "cap": 41240000000.0
   },
   {
    "t": "IQV",
    "n": "IQVIA",
    "sector": "헬스케어",
    "ind": "Life Sciences Tools & Services",
-   "cap": 42970000000.0
-  },
-  {
-   "t": "XYZ",
-   "n": "Block, Inc.",
-   "sector": "금융",
-   "ind": "Transaction & Payment Processing Services",
-   "cap": 47530000000.0
+   "cap": 42020000000.0
   },
   {
    "t": "VST",
    "n": "Vistra Corp.",
    "sector": "유틸리티",
    "ind": "Electric Utilities",
-   "cap": 45380000000.0
+   "cap": 44670000000.0
   },
   {
-   "t": "AIG",
-   "n": "American International Group",
-   "sector": "금융",
-   "ind": "Multi-line Insurance",
-   "cap": 41250000000.0
+   "t": "NKE",
+   "n": "Nike, Inc.",
+   "sector": "임의소비재",
+   "ind": "Apparel, Accessories & Luxury Goods",
+   "cap": 50630000000.0
   },
   {
-   "t": "CIEN",
-   "n": "Ciena",
-   "sector": "기술",
-   "ind": "Communications Equipment",
-   "cap": 41610000000.0
-  },
-  {
-   "t": "PRU",
-   "n": "Prudential Financial",
-   "sector": "금융",
-   "ind": "Life & Health Insurance",
-   "cap": 40940000000.0
-  },
-  {
-   "t": "TTWO",
-   "n": "Take-Two Interactive",
-   "sector": "커뮤니케이션",
-   "ind": "Interactive Home Entertainment",
-   "cap": 42910000000.0
-  },
-  {
-   "t": "OXY",
-   "n": "Occidental Petroleum",
-   "sector": "에너지",
-   "ind": "Oil & Gas Exploration & Production",
-   "cap": 54990000000.0
-  },
-  {
-   "t": "TER",
-   "n": "Teradyne",
-   "sector": "기술",
-   "ind": "Semiconductor Materials & Equipment",
-   "cap": 39800000000.0
+   "t": "EBAY",
+   "n": "eBay Inc.",
+   "sector": "임의소비재",
+   "ind": "Broadline Retail",
+   "cap": 44520000000.0
   },
   {
    "t": "VEEV",
    "n": "Veeva Systems",
    "sector": "헬스케어",
    "ind": "Health Care Technology",
-   "cap": 43310000000.0
+   "cap": 44280000000.0
   },
   {
-   "t": "P",
-   "n": "Everpure",
-   "sector": "기술",
-   "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 39760000000.0
+   "t": "XYZ",
+   "n": "Block, Inc.",
+   "sector": "금융",
+   "ind": "Transaction & Payment Processing Services",
+   "cap": 44840000000.0
   },
   {
-   "t": "SYY",
-   "n": "Sysco",
-   "sector": "필수소비재",
-   "ind": "Food Distributors",
-   "cap": 40440000000.0
+   "t": "TTWO",
+   "n": "Take-Two Interactive",
+   "sector": "커뮤니케이션",
+   "ind": "Interactive Home Entertainment",
+   "cap": 42270000000.0
   },
   {
-   "t": "WEC",
-   "n": "WEC Energy Group",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 39260000000.0
-  },
-  {
-   "t": "KR",
-   "n": "Kroger",
-   "sector": "필수소비재",
-   "ind": "Food Retail",
-   "cap": 40010000000.0
-  },
-  {
-   "t": "OKTA",
-   "n": "Okta, Inc.",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 40620000000.0
+   "t": "AIG",
+   "n": "American International Group",
+   "sector": "금융",
+   "ind": "Multi-line Insurance",
+   "cap": 39240000000.0
   },
   {
    "t": "CBOE",
    "n": "Cboe Global Markets",
    "sector": "금융",
    "ind": "Financial Exchanges & Data",
-   "cap": 38570000000.0
+   "cap": 38980000000.0
+  },
+  {
+   "t": "KR",
+   "n": "Kroger",
+   "sector": "필수소비재",
+   "ind": "Food Retail",
+   "cap": 39430000000.0
+  },
+  {
+   "t": "WEC",
+   "n": "WEC Energy Group",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 38650000000.0
+  },
+  {
+   "t": "OXY",
+   "n": "Occidental Petroleum",
+   "sector": "에너지",
+   "ind": "Oil & Gas Exploration & Production",
+   "cap": 52570000000.0
+  },
+  {
+   "t": "FIX",
+   "n": "Comfort Systems USA",
+   "sector": "산업재",
+   "ind": "Construction & Engineering",
+   "cap": 37670000000.0
+  },
+  {
+   "t": "SYY",
+   "n": "Sysco",
+   "sector": "필수소비재",
+   "ind": "Food Distributors",
+   "cap": 38960000000.0
   },
   {
    "t": "CBRE",
    "n": "CBRE Group",
    "sector": "부동산",
    "ind": "Real Estate Services",
-   "cap": 39010000000.0
+   "cap": 38230000000.0
   },
   {
-   "t": "PEG",
-   "n": "Public Service Enterprise Group",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 38290000000.0
+   "t": "PRU",
+   "n": "Prudential Financial",
+   "sector": "금융",
+   "ind": "Life & Health Insurance",
+   "cap": 37410000000.0
   },
   {
    "t": "CCL",
    "n": "Carnival Corporation",
    "sector": "임의소비재",
    "ind": "Hotels, Resorts & Cruise Lines",
-   "cap": 39530000000.0
-  },
-  {
-   "t": "VMC",
-   "n": "Vulcan Materials Company",
-   "sector": "소재",
-   "ind": "Construction Materials",
-   "cap": 37230000000.0
-  },
-  {
-   "t": "GEHC",
-   "n": "GE HealthCare",
-   "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 37400000000.0
-  },
-  {
-   "t": "DHI",
-   "n": "D. R. Horton",
-   "sector": "임의소비재",
-   "ind": "Homebuilding",
-   "cap": 39360000000.0
+   "cap": 39140000000.0
   },
   {
    "t": "FANG",
    "n": "Diamondback Energy",
    "sector": "에너지",
    "ind": "Oil & Gas Exploration & Production",
-   "cap": 50670000000.0
+   "cap": 50390000000.0
   },
   {
-   "t": "PAYX",
-   "n": "Paychex",
-   "sector": "산업재",
-   "ind": "Human Resource & Employment Services",
-   "cap": 41040000000.0
-  },
-  {
-   "t": "MCHP",
-   "n": "Microchip Technology",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 36370000000.0
-  },
-  {
-   "t": "HIG",
-   "n": "Hartford (The)",
-   "sector": "금융",
-   "ind": "Property & Casualty Insurance",
-   "cap": 35870000000.0
-  },
-  {
-   "t": "UAL",
-   "n": "United Airlines Holdings",
-   "sector": "산업재",
-   "ind": "Passenger Airlines",
-   "cap": 35400000000.0
-  },
-  {
-   "t": "ACGL",
-   "n": "Arch Capital Group",
-   "sector": "금융",
-   "ind": "Property & Casualty Insurance",
-   "cap": 33820000000.0
+   "t": "PEG",
+   "n": "Public Service Enterprise Group",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 36740000000.0
   },
   {
    "t": "CCI",
    "n": "Crown Castle",
    "sector": "부동산",
    "ind": "Telecom Tower REITs",
-   "cap": 35230000000.0
+   "cap": 36670000000.0
+  },
+  {
+   "t": "DHI",
+   "n": "D. R. Horton",
+   "sector": "임의소비재",
+   "ind": "Homebuilding",
+   "cap": 38330000000.0
+  },
+  {
+   "t": "VMC",
+   "n": "Vulcan Materials Company",
+   "sector": "소재",
+   "ind": "Construction Materials",
+   "cap": 36070000000.0
+  },
+  {
+   "t": "P",
+   "n": "Everpure",
+   "sector": "기술",
+   "ind": "Technology Hardware, Storage & Peripherals",
+   "cap": 36500000000.0
+  },
+  {
+   "t": "PAYX",
+   "n": "Paychex",
+   "sector": "산업재",
+   "ind": "Human Resource & Employment Services",
+   "cap": 40110000000.0
+  },
+  {
+   "t": "GEHC",
+   "n": "GE HealthCare",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 35190000000.0
+  },
+  {
+   "t": "HIG",
+   "n": "Hartford (The)",
+   "sector": "금융",
+   "ind": "Property & Casualty Insurance",
+   "cap": 34810000000.0
   },
   {
    "t": "IBKR",
    "n": "Interactive Brokers",
    "sector": "금융",
    "ind": "Investment Banking & Brokerage",
-   "cap": 34960000000.0
+   "cap": 35040000000.0
   },
   {
-   "t": "ODFL",
-   "n": "Old Dominion",
-   "sector": "산업재",
-   "ind": "Cargo Ground Transportation",
-   "cap": 38210000000.0
+   "t": "ACGL",
+   "n": "Arch Capital Group",
+   "sector": "금융",
+   "ind": "Property & Casualty Insurance",
+   "cap": 33170000000.0
   },
   {
    "t": "NTAP",
    "n": "NetApp",
    "sector": "기술",
    "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 34240000000.000004
-  },
-  {
-   "t": "WDAY",
-   "n": "Workday, Inc.",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 40590000000.0
-  },
-  {
-   "t": "EXR",
-   "n": "Extra Space Storage",
-   "sector": "부동산",
-   "ind": "Self-Storage REITs",
-   "cap": 35040000000.0
-  },
-  {
-   "t": "MTD",
-   "n": "Mettler Toledo",
-   "sector": "헬스케어",
-   "ind": "Life Sciences Tools & Services",
-   "cap": 33770000000.000004
-  },
-  {
-   "t": "RMD",
-   "n": "ResMed",
-   "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 32909999999.999996
-  },
-  {
-   "t": "MLM",
-   "n": "Martin Marietta Materials",
-   "sector": "소재",
-   "ind": "Construction Materials",
-   "cap": 39910000000.0
-  },
-  {
-   "t": "ILMN",
-   "n": "Illumina, Inc.",
-   "sector": "헬스케어",
-   "ind": "Life Sciences Tools & Services",
-   "cap": 32909999999.999996
-  },
-  {
-   "t": "WTW",
-   "n": "Willis Towers Watson",
-   "sector": "금융",
-   "ind": "Insurance Brokers",
-   "cap": 32570000000.0
-  },
-  {
-   "t": "ADM",
-   "n": "Archer Daniels Midland",
-   "sector": "필수소비재",
-   "ind": "Agricultural Products & Services",
-   "cap": 32000000000.0
+   "cap": 33759999999.999996
   },
   {
    "t": "ZTS",
    "n": "Zoetis",
    "sector": "헬스케어",
    "ind": "Pharmaceuticals",
-   "cap": 31930000000.0
+   "cap": 33240000000.000004
   },
   {
-   "t": "PCG",
-   "n": "PG&E Corporation",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 32240000000.000004
+   "t": "EXR",
+   "n": "Extra Space Storage",
+   "sector": "부동산",
+   "ind": "Self-Storage REITs",
+   "cap": 34380000000.0
+  },
+  {
+   "t": "RMD",
+   "n": "ResMed",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 32390000000.0
+  },
+  {
+   "t": "WDAY",
+   "n": "Workday, Inc.",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 39590000000.0
+  },
+  {
+   "t": "UAL",
+   "n": "United Airlines Holdings",
+   "sector": "산업재",
+   "ind": "Passenger Airlines",
+   "cap": 33189999999.999996
+  },
+  {
+   "t": "MTD",
+   "n": "Mettler Toledo",
+   "sector": "헬스케어",
+   "ind": "Life Sciences Tools & Services",
+   "cap": 33119999999.999996
+  },
+  {
+   "t": "TER",
+   "n": "Teradyne",
+   "sector": "기술",
+   "ind": "Semiconductor Materials & Equipment",
+   "cap": 33009999999.999996
+  },
+  {
+   "t": "CIEN",
+   "n": "Ciena",
+   "sector": "기술",
+   "ind": "Communications Equipment",
+   "cap": 33119999999.999996
+  },
+  {
+   "t": "MLM",
+   "n": "Martin Marietta Materials",
+   "sector": "소재",
+   "ind": "Construction Materials",
+   "cap": 38610000000.0
+  },
+  {
+   "t": "OKTA",
+   "n": "Okta, Inc.",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 34340000000.000004
+  },
+  {
+   "t": "WTW",
+   "n": "Willis Towers Watson",
+   "sector": "금융",
+   "ind": "Insurance Brokers",
+   "cap": 31960000000.0
   },
   {
    "t": "EQT",
    "n": "EQT Corporation",
    "sector": "에너지",
    "ind": "Oil & Gas Exploration & Production",
-   "cap": 32150000000.0
+   "cap": 31860000000.0
   },
   {
-   "t": "CNC",
-   "n": "Centene Corporation",
-   "sector": "헬스케어",
-   "ind": "Managed Health Care",
-   "cap": 32130000000.000004
-  },
-  {
-   "t": "IRM",
-   "n": "Iron Mountain",
-   "sector": "부동산",
-   "ind": "Other Specialized REITs",
-   "cap": 31810000000.0
-  },
-  {
-   "t": "TDY",
-   "n": "Teledyne Technologies",
-   "sector": "기술",
-   "ind": "Electronic Equipment & Instruments",
-   "cap": 31480000000.0
-  },
-  {
-   "t": "AEE",
-   "n": "Ameren",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 31640000000.0
-  },
-  {
-   "t": "ARES",
-   "n": "Ares Management",
-   "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 46290000000.0
-  },
-  {
-   "t": "NTRS",
-   "n": "Northern Trust",
-   "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 30860000000.0
+   "t": "ODFL",
+   "n": "Old Dominion",
+   "sector": "산업재",
+   "ind": "Cargo Ground Transportation",
+   "cap": 34770000000.0
   },
   {
    "t": "AWK",
    "n": "American Water Works",
    "sector": "유틸리티",
    "ind": "Water Utilities",
-   "cap": 30920000000.0
-  },
-  {
-   "t": "EME",
-   "n": "Emcor",
-   "sector": "산업재",
-   "ind": "Construction & Engineering",
-   "cap": 30290000000.0
-  },
-  {
-   "t": "IR",
-   "n": "Ingersoll Rand",
-   "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 33970000000.0
-  },
-  {
-   "t": "CPAY",
-   "n": "Corpay",
-   "sector": "금융",
-   "ind": "Transaction & Payment Processing Services",
-   "cap": 29650000000.0
-  },
-  {
-   "t": "LH",
-   "n": "Labcorp",
-   "sector": "헬스케어",
-   "ind": "Health Care Services",
-   "cap": 30580000000.0
-  },
-  {
-   "t": "STLD",
-   "n": "Steel Dynamics",
-   "sector": "소재",
-   "ind": "Steel",
-   "cap": 32009999999.999996
-  },
-  {
-   "t": "LYV",
-   "n": "Live Nation Entertainment",
-   "sector": "커뮤니케이션",
-   "ind": "Movies & Entertainment",
-   "cap": 44180000000.0
-  },
-  {
-   "t": "MTB",
-   "n": "M&T Bank",
-   "sector": "금융",
-   "ind": "Regional Banks",
-   "cap": 29890000000.0
-  },
-  {
-   "t": "OTIS",
-   "n": "Otis Worldwide",
-   "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 29860000000.0
-  },
-  {
-   "t": "DG",
-   "n": "Dollar General",
-   "sector": "필수소비재",
-   "ind": "Consumer Staples Merchandise Retail",
-   "cap": 29570000000.0
-  },
-  {
-   "t": "FLEX",
-   "n": "Flex Ltd.",
-   "sector": "기술",
-   "ind": "Electronic Manufacturing Services",
-   "cap": 29610000000.0
-  },
-  {
-   "t": "TWLO",
-   "n": "Twilio",
-   "sector": "기술",
-   "ind": "Systems Software",
-   "cap": 29750000000.0
-  },
-  {
-   "t": "ATO",
-   "n": "Atmos Energy",
-   "sector": "유틸리티",
-   "ind": "Gas Utilities",
-   "cap": 29480000000.0
+   "cap": 31480000000.0
   },
   {
    "t": "AXON",
    "n": "Axon Enterprise",
    "sector": "산업재",
    "ind": "Aerospace & Defense",
-   "cap": 29360000000.0
+   "cap": 31380000000.0
   },
   {
-   "t": "FISV",
-   "n": "Fiserv",
+   "t": "MCHP",
+   "n": "Microchip Technology",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 31130000000.0
+  },
+  {
+   "t": "PCG",
+   "n": "PG&E Corporation",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 30830000000.0
+  },
+  {
+   "t": "LYV",
+   "n": "Live Nation Entertainment",
+   "sector": "커뮤니케이션",
+   "ind": "Movies & Entertainment",
+   "cap": 45110000000.0
+  },
+  {
+   "t": "CNC",
+   "n": "Centene Corporation",
+   "sector": "헬스케어",
+   "ind": "Managed Health Care",
+   "cap": 30620000000.0
+  },
+  {
+   "t": "LH",
+   "n": "Labcorp",
+   "sector": "헬스케어",
+   "ind": "Health Care Services",
+   "cap": 30700000000.0
+  },
+  {
+   "t": "ADM",
+   "n": "Archer Daniels Midland",
+   "sector": "필수소비재",
+   "ind": "Agricultural Products & Services",
+   "cap": 30010000000.0
+  },
+  {
+   "t": "IRM",
+   "n": "Iron Mountain",
+   "sector": "부동산",
+   "ind": "Other Specialized REITs",
+   "cap": 30430000000.0
+  },
+  {
+   "t": "ILMN",
+   "n": "Illumina, Inc.",
+   "sector": "헬스케어",
+   "ind": "Life Sciences Tools & Services",
+   "cap": 30480000000.0
+  },
+  {
+   "t": "AEE",
+   "n": "Ameren",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 30220000000.0
+  },
+  {
+   "t": "TDY",
+   "n": "Teledyne Technologies",
+   "sector": "기술",
+   "ind": "Electronic Equipment & Instruments",
+   "cap": 29740000000.0
+  },
+  {
+   "t": "DG",
+   "n": "Dollar General",
+   "sector": "필수소비재",
+   "ind": "Consumer Staples Merchandise Retail",
+   "cap": 29450000000.0
+  },
+  {
+   "t": "CPAY",
+   "n": "Corpay",
    "sector": "금융",
    "ind": "Transaction & Payment Processing Services",
-   "cap": 29340000000.0
-  },
-  {
-   "t": "VLTO",
-   "n": "Veralto",
-   "sector": "산업재",
-   "ind": "Environmental & Facilities Services",
-   "cap": 29110000000.0
-  },
-  {
-   "t": "CTSH",
-   "n": "Cognizant",
-   "sector": "기술",
-   "ind": "IT Consulting & Other Services",
-   "cap": 28920000000.0
+   "cap": 28620000000.0
   },
   {
    "t": "DGX",
    "n": "Quest Diagnostics",
    "sector": "헬스케어",
    "ind": "Health Care Services",
-   "cap": 29110000000.0
+   "cap": 29260000000.0
   },
   {
-   "t": "EXPE",
-   "n": "Expedia Group",
-   "sector": "임의소비재",
-   "ind": "Hotels, Resorts & Cruise Lines",
-   "cap": 29990000000.0
-  },
-  {
-   "t": "DTE",
-   "n": "DTE Energy",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 28880000000.0
-  },
-  {
-   "t": "HPQ",
-   "n": "HP Inc.",
-   "sector": "기술",
-   "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 28440000000.0
-  },
-  {
-   "t": "HBAN",
-   "n": "Huntington Bancshares",
+   "t": "ARES",
+   "n": "Ares Management",
    "sector": "금융",
-   "ind": "Regional Banks",
-   "cap": 28900000000.0
+   "ind": "Asset Management & Custody Banks",
+   "cap": 42360000000.0
   },
   {
-   "t": "EL",
-   "n": "Estée Lauder Companies (The)",
-   "sector": "필수소비재",
-   "ind": "Personal Care Products",
-   "cap": 42080000000.0
-  },
-  {
-   "t": "CINF",
-   "n": "Cincinnati Financial",
-   "sector": "금융",
-   "ind": "Property & Casualty Insurance",
-   "cap": 28640000000.0
-  },
-  {
-   "t": "DOV",
-   "n": "Dover Corporation",
-   "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 28160000000.0
-  },
-  {
-   "t": "DLTR",
-   "n": "Dollar Tree",
-   "sector": "필수소비재",
-   "ind": "Consumer Staples Merchandise Retail",
-   "cap": 27590000000.0
-  },
-  {
-   "t": "RJF",
-   "n": "Raymond James Financial",
-   "sector": "금융",
-   "ind": "Investment Banking & Brokerage",
-   "cap": 30980000000.0
-  },
-  {
-   "t": "ON",
-   "n": "ON Semiconductor",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 27850000000.0
-  },
-  {
-   "t": "DRI",
-   "n": "Darden Restaurants",
-   "sector": "임의소비재",
-   "ind": "Restaurants",
-   "cap": 27600000000.0
-  },
-  {
-   "t": "PPG",
-   "n": "PPG Industries",
+   "t": "STLD",
+   "n": "Steel Dynamics",
    "sector": "소재",
-   "ind": "Specialty Chemicals",
-   "cap": 27480000000.0
-  },
-  {
-   "t": "CNP",
-   "n": "CenterPoint Energy",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 27700000000.0
-  },
-  {
-   "t": "ULTA",
-   "n": "Ulta Beauty",
-   "sector": "임의소비재",
-   "ind": "Other Specialty Retail",
-   "cap": 27210000000.0
-  },
-  {
-   "t": "ES",
-   "n": "Eversource Energy",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 27090000000.0
-  },
-  {
-   "t": "JBL",
-   "n": "Jabil",
-   "sector": "기술",
-   "ind": "Electronic Manufacturing Services",
-   "cap": 26540000000.0
-  },
-  {
-   "t": "PPL",
-   "n": "PPL Corporation",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 26900000000.0
-  },
-  {
-   "t": "CHD",
-   "n": "Church & Dwight",
-   "sector": "필수소비재",
-   "ind": "Household Products",
-   "cap": 26780000000.0
+   "ind": "Steel",
+   "cap": 30280000000.0
   },
   {
    "t": "DXCM",
    "n": "Dexcom",
    "sector": "헬스케어",
    "ind": "Health Care Equipment",
-   "cap": 26680000000.0
+   "cap": 28370000000.0
   },
   {
-   "t": "EXPD",
-   "n": "Expeditors International",
+   "t": "EXPE",
+   "n": "Expedia Group",
+   "sector": "임의소비재",
+   "ind": "Hotels, Resorts & Cruise Lines",
+   "cap": 29440000000.0
+  },
+  {
+   "t": "IR",
+   "n": "Ingersoll Rand",
    "sector": "산업재",
-   "ind": "Air Freight & Logistics",
-   "cap": 26850000000.0
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 31920000000.0
   },
   {
-   "t": "VICI",
-   "n": "Vici Properties",
-   "sector": "부동산",
-   "ind": "Hotel & Resort REITs",
-   "cap": 26900000000.0
+   "t": "NTRS",
+   "n": "Northern Trust",
+   "sector": "금융",
+   "ind": "Asset Management & Custody Banks",
+   "cap": 28240000000.0
   },
   {
-   "t": "VRSN",
-   "n": "Verisign",
+   "t": "ATO",
+   "n": "Atmos Energy",
+   "sector": "유틸리티",
+   "ind": "Gas Utilities",
+   "cap": 28620000000.0
+  },
+  {
+   "t": "DTE",
+   "n": "DTE Energy",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 28250000000.0
+  },
+  {
+   "t": "CTSH",
+   "n": "Cognizant",
    "sector": "기술",
-   "ind": "Internet Services & Infrastructure",
-   "cap": 29300000000.0
+   "ind": "IT Consulting & Other Services",
+   "cap": 28020000000.0
+  },
+  {
+   "t": "VLTO",
+   "n": "Veralto",
+   "sector": "산업재",
+   "ind": "Environmental & Facilities Services",
+   "cap": 28090000000.0
+  },
+  {
+   "t": "MTB",
+   "n": "M&T Bank",
+   "sector": "금융",
+   "ind": "Regional Banks",
+   "cap": 27970000000.0
+  },
+  {
+   "t": "EME",
+   "n": "Emcor",
+   "sector": "산업재",
+   "ind": "Construction & Engineering",
+   "cap": 27640000000.0
+  },
+  {
+   "t": "DLTR",
+   "n": "Dollar Tree",
+   "sector": "필수소비재",
+   "ind": "Consumer Staples Merchandise Retail",
+   "cap": 26880000000.0
+  },
+  {
+   "t": "CINF",
+   "n": "Cincinnati Financial",
+   "sector": "금융",
+   "ind": "Property & Casualty Insurance",
+   "cap": 27730000000.0
   },
   {
    "t": "CASY",
    "n": "Casey's",
    "sector": "필수소비재",
    "ind": "Food Retail",
-   "cap": 26260000000.0
-  },
-  {
-   "t": "HAL",
-   "n": "Halliburton",
-   "sector": "에너지",
-   "ind": "Oil & Gas Equipment & Services",
-   "cap": 26110000000.0
-  },
-  {
-   "t": "TPR",
-   "n": "Tapestry, Inc.",
-   "sector": "임의소비재",
-   "ind": "Apparel, Accessories & Luxury Goods",
-   "cap": 25930000000.0
-  },
-  {
-   "t": "HSY",
-   "n": "Hershey Company (The)",
-   "sector": "필수소비재",
-   "ind": "Packaged Foods & Meats",
-   "cap": 35570000000.0
-  },
-  {
-   "t": "WST",
-   "n": "West Pharmaceutical Services",
-   "sector": "헬스케어",
-   "ind": "Health Care Supplies",
-   "cap": 25480000000.0
-  },
-  {
-   "t": "Q",
-   "n": "Qnity Electronics",
-   "sector": "기술",
-   "ind": "Semiconductor Materials & Equipment",
-   "cap": 25440000000.0
+   "cap": 27350000000.0
   },
   {
    "t": "VRSK",
    "n": "Verisk Analytics",
    "sector": "산업재",
    "ind": "Research & Consulting Services",
-   "cap": 25240000000.0
+   "cap": 27110000000.0
   },
   {
-   "t": "OMC",
-   "n": "Omnicom Group",
-   "sector": "커뮤니케이션",
-   "ind": "Advertising",
-   "cap": 25180000000.0
+   "t": "OTIS",
+   "n": "Otis Worldwide",
+   "sector": "산업재",
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 27300000000.0
   },
   {
-   "t": "CFG",
-   "n": "Citizens Financial Group",
+   "t": "HBAN",
+   "n": "Huntington Bancshares",
    "sector": "금융",
    "ind": "Regional Banks",
-   "cap": 25150000000.0
+   "cap": 27290000000.0
   },
   {
-   "t": "STE",
-   "n": "Steris",
-   "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 24860000000.0
-  },
-  {
-   "t": "EIX",
-   "n": "Edison International",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 24700000000.0
-  },
-  {
-   "t": "FE",
-   "n": "FirstEnergy",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 27320000000.0
-  },
-  {
-   "t": "HUBB",
-   "n": "Hubbell Incorporated",
-   "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 24040000000.0
-  },
-  {
-   "t": "PHM",
-   "n": "PulteGroup",
+   "t": "ULTA",
+   "n": "Ulta Beauty",
    "sector": "임의소비재",
-   "ind": "Homebuilding",
-   "cap": 23380000000.0
+   "ind": "Other Specialty Retail",
+   "cap": 26730000000.0
   },
   {
-   "t": "XYL",
-   "n": "Xylem Inc.",
-   "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 22960000000.0
+   "t": "CNP",
+   "n": "CenterPoint Energy",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 27280000000.0
+  },
+  {
+   "t": "HPQ",
+   "n": "HP Inc.",
+   "sector": "기술",
+   "ind": "Technology Hardware, Storage & Peripherals",
+   "cap": 26000000000.0
   },
   {
    "t": "CPRT",
    "n": "Copart",
    "sector": "산업재",
    "ind": "Diversified Support Services",
-   "cap": 25730000000.0
+   "cap": 27870000000.0
   },
   {
-   "t": "LUV",
-   "n": "Southwest Airlines",
+   "t": "EL",
+   "n": "Estée Lauder Companies (The)",
+   "sector": "필수소비재",
+   "ind": "Personal Care Products",
+   "cap": 38860000000.0
+  },
+  {
+   "t": "RJF",
+   "n": "Raymond James Financial",
+   "sector": "금융",
+   "ind": "Investment Banking & Brokerage",
+   "cap": 29440000000.0
+  },
+  {
+   "t": "CHD",
+   "n": "Church & Dwight",
+   "sector": "필수소비재",
+   "ind": "Household Products",
+   "cap": 26360000000.0
+  },
+  {
+   "t": "DOV",
+   "n": "Dover Corporation",
    "sector": "산업재",
-   "ind": "Passenger Airlines",
-   "cap": 23070000000.0
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 26020000000.0
   },
   {
-   "t": "VTRS",
-   "n": "Viatris",
-   "sector": "헬스케어",
-   "ind": "Pharmaceuticals",
-   "cap": 22780000000.0
-  },
-  {
-   "t": "WSM",
-   "n": "Williams-Sonoma, Inc.",
+   "t": "DRI",
+   "n": "Darden Restaurants",
    "sector": "임의소비재",
-   "ind": "Homefurnishing Retail",
-   "cap": 22590000000.0
+   "ind": "Restaurants",
+   "cap": 26380000000.0
   },
   {
-   "t": "RF",
-   "n": "Regions Financial Corporation",
+   "t": "ES",
+   "n": "Eversource Energy",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 26520000000.0
+  },
+  {
+   "t": "VICI",
+   "n": "Vici Properties",
+   "sector": "부동산",
+   "ind": "Hotel & Resort REITs",
+   "cap": 26290000000.0
+  },
+  {
+   "t": "VRSN",
+   "n": "Verisign",
+   "sector": "기술",
+   "ind": "Internet Services & Infrastructure",
+   "cap": 28880000000.0
+  },
+  {
+   "t": "PPG",
+   "n": "PPG Industries",
+   "sector": "소재",
+   "ind": "Specialty Chemicals",
+   "cap": 26100000000.0
+  },
+  {
+   "t": "HSY",
+   "n": "Hershey Company (The)",
+   "sector": "필수소비재",
+   "ind": "Packaged Foods & Meats",
+   "cap": 35910000000.0
+  },
+  {
+   "t": "EXPD",
+   "n": "Expeditors International",
+   "sector": "산업재",
+   "ind": "Air Freight & Logistics",
+   "cap": 25900000000.0
+  },
+  {
+   "t": "TWLO",
+   "n": "Twilio",
+   "sector": "기술",
+   "ind": "Systems Software",
+   "cap": 26170000000.0
+  },
+  {
+   "t": "FISV",
+   "n": "Fiserv",
+   "sector": "금융",
+   "ind": "Transaction & Payment Processing Services",
+   "cap": 25950000000.0
+  },
+  {
+   "t": "WST",
+   "n": "West Pharmaceutical Services",
+   "sector": "헬스케어",
+   "ind": "Health Care Supplies",
+   "cap": 25430000000.0
+  },
+  {
+   "t": "PPL",
+   "n": "PPL Corporation",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 25380000000.0
+  },
+  {
+   "t": "OMC",
+   "n": "Omnicom Group",
+   "sector": "커뮤니케이션",
+   "ind": "Advertising",
+   "cap": 25040000000.0
+  },
+  {
+   "t": "HAL",
+   "n": "Halliburton",
+   "sector": "에너지",
+   "ind": "Oil & Gas Equipment & Services",
+   "cap": 25000000000.0
+  },
+  {
+   "t": "FLEX",
+   "n": "Flex Ltd.",
+   "sector": "기술",
+   "ind": "Electronic Manufacturing Services",
+   "cap": 24620000000.0
+  },
+  {
+   "t": "JBL",
+   "n": "Jabil",
+   "sector": "기술",
+   "ind": "Electronic Manufacturing Services",
+   "cap": 23790000000.0
+  },
+  {
+   "t": "EIX",
+   "n": "Edison International",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 24080000000.0
+  },
+  {
+   "t": "STE",
+   "n": "Steris",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 24190000000.0
+  },
+  {
+   "t": "ON",
+   "n": "ON Semiconductor",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 24010000000.0
+  },
+  {
+   "t": "FE",
+   "n": "FirstEnergy",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 26390000000.0
+  },
+  {
+   "t": "TPR",
+   "n": "Tapestry, Inc.",
+   "sector": "임의소비재",
+   "ind": "Apparel, Accessories & Luxury Goods",
+   "cap": 23580000000.0
+  },
+  {
+   "t": "CFG",
+   "n": "Citizens Financial Group",
    "sector": "금융",
    "ind": "Regional Banks",
-   "cap": 22490000000.0
-  },
-  {
-   "t": "CDW",
-   "n": "CDW Corporation",
-   "sector": "기술",
-   "ind": "Technology Distributors",
-   "cap": 22620000000.0
-  },
-  {
-   "t": "CMS",
-   "n": "CMS Energy",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 22220000000.0
-  },
-  {
-   "t": "SW",
-   "n": "Smurfit Westrock",
-   "sector": "소재",
-   "ind": "Paper & Plastic Packaging Products & Materials",
-   "cap": 22080000000.0
-  },
-  {
-   "t": "TROW",
-   "n": "T. Rowe Price",
-   "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 22300000000.0
-  },
-  {
-   "t": "FFIV",
-   "n": "F5, Inc.",
-   "sector": "기술",
-   "ind": "Communications Equipment",
-   "cap": 22310000000.0
+   "cap": 23360000000.0
   },
   {
    "t": "FOXA",
    "n": "Fox Corporation (Class A)",
    "sector": "커뮤니케이션",
    "ind": "Broadcasting",
-   "cap": 38020000000.0
+   "cap": 40090000000.0
   },
   {
-   "t": "KHC",
-   "n": "Kraft Heinz",
-   "sector": "필수소비재",
-   "ind": "Packaged Foods & Meats",
-   "cap": 30130000000.0
-  },
-  {
-   "t": "PKG",
-   "n": "Packaging Corporation of America",
-   "sector": "소재",
-   "ind": "Paper & Plastic Packaging Products & Materials",
-   "cap": 21770000000.0
-  },
-  {
-   "t": "BRO",
-   "n": "Brown & Brown",
-   "sector": "금융",
-   "ind": "Insurance Brokers",
-   "cap": 25080000000.0
+   "t": "PHM",
+   "n": "PulteGroup",
+   "sector": "임의소비재",
+   "ind": "Homebuilding",
+   "cap": 22770000000.0
   },
   {
    "t": "COIN",
    "n": "Coinbase",
    "sector": "금융",
    "ind": "Financial Exchanges & Data",
-   "cap": 25780000000.0
+   "cap": 26630000000.0
   },
   {
-   "t": "IFF",
-   "n": "International Flavors & Fragrances",
-   "sector": "소재",
-   "ind": "Specialty Chemicals",
-   "cap": 21250000000.0
-  },
-  {
-   "t": "NRG",
-   "n": "NRG Energy",
-   "sector": "유틸리티",
-   "ind": "Independent Power Producers & Energy Traders",
-   "cap": 21610000000.0
-  },
-  {
-   "t": "STZ",
-   "n": "Constellation Brands",
-   "sector": "필수소비재",
-   "ind": "Distillers & Vintners",
-   "cap": 24470000000.0
-  },
-  {
-   "t": "SYF",
-   "n": "Synchrony Financial",
-   "sector": "금융",
-   "ind": "Consumer Finance",
-   "cap": 20720000000.0
-  },
-  {
-   "t": "DD",
-   "n": "DuPont",
+   "t": "XYL",
+   "n": "Xylem Inc.",
    "sector": "산업재",
-   "ind": "Industrial Conglomerates",
-   "cap": 21240000000.0
-  },
-  {
-   "t": "NI",
-   "n": "NiSource",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 21490000000.0
-  },
-  {
-   "t": "PFG",
-   "n": "Principal Financial Group",
-   "sector": "금융",
-   "ind": "Life & Health Insurance",
-   "cap": 23240000000.0
-  },
-  {
-   "t": "SN",
-   "n": "SharkNinja, Inc.",
-   "sector": "기타",
-   "ind": "",
-   "cap": 36350000000.0
-  },
-  {
-   "t": "GPN",
-   "n": "Global Payments",
-   "sector": "금융",
-   "ind": "Transaction & Payment Processing Services",
-   "cap": 25300000000.0
-  },
-  {
-   "t": "PTC",
-   "n": "PTC Inc.",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 21430000000.0
-  },
-  {
-   "t": "DOW",
-   "n": "Dow Inc.",
-   "sector": "소재",
-   "ind": "Commodity Chemicals",
-   "cap": 21320000000.0
-  },
-  {
-   "t": "EFX",
-   "n": "Equifax",
-   "sector": "산업재",
-   "ind": "Research & Consulting Services",
-   "cap": 20720000000.0
-  },
-  {
-   "t": "AMCR",
-   "n": "Amcor",
-   "sector": "소재",
-   "ind": "Paper & Plastic Packaging Products & Materials",
-   "cap": 20640000000.0
-  },
-  {
-   "t": "BBY",
-   "n": "Best Buy",
-   "sector": "임의소비재",
-   "ind": "Computer & Electronics Retail",
-   "cap": 21790000000.0
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 22040000000.0
   },
   {
    "t": "BR",
    "n": "Broadridge Financial Solutions",
    "sector": "산업재",
    "ind": "Data Processing & Outsourced Services",
-   "cap": 20240000000.0
+   "cap": 22000000000.0
   },
   {
-   "t": "EVRG",
-   "n": "Evergy",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 20700000000.0
-  },
-  {
-   "t": "FTV",
-   "n": "Fortive",
+   "t": "HUBB",
+   "n": "Hubbell Incorporated",
    "sector": "산업재",
    "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 20240000000.0
+   "cap": 22110000000.0
+  },
+  {
+   "t": "VTRS",
+   "n": "Viatris",
+   "sector": "헬스케어",
+   "ind": "Pharmaceuticals",
+   "cap": 22140000000.0
+  },
+  {
+   "t": "CMS",
+   "n": "CMS Energy",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 22050000000.0
+  },
+  {
+   "t": "FFIV",
+   "n": "F5, Inc.",
+   "sector": "기술",
+   "ind": "Communications Equipment",
+   "cap": 22050000000.0
+  },
+  {
+   "t": "KHC",
+   "n": "Kraft Heinz",
+   "sector": "필수소비재",
+   "ind": "Packaged Foods & Meats",
+   "cap": 29600000000.0
+  },
+  {
+   "t": "Q",
+   "n": "Qnity Electronics",
+   "sector": "기술",
+   "ind": "Semiconductor Materials & Equipment",
+   "cap": 21610000000.0
+  },
+  {
+   "t": "WSM",
+   "n": "Williams-Sonoma, Inc.",
+   "sector": "임의소비재",
+   "ind": "Homefurnishing Retail",
+   "cap": 21440000000.0
+  },
+  {
+   "t": "STZ",
+   "n": "Constellation Brands",
+   "sector": "필수소비재",
+   "ind": "Distillers & Vintners",
+   "cap": 24140000000.0
+  },
+  {
+   "t": "RF",
+   "n": "Regions Financial Corporation",
+   "sector": "금융",
+   "ind": "Regional Banks",
+   "cap": 21220000000.0
+  },
+  {
+   "t": "CDW",
+   "n": "CDW Corporation",
+   "sector": "기술",
+   "ind": "Technology Distributors",
+   "cap": 21420000000.0
+  },
+  {
+   "t": "BRO",
+   "n": "Brown & Brown",
+   "sector": "금융",
+   "ind": "Insurance Brokers",
+   "cap": 24460000000.0
+  },
+  {
+   "t": "PKG",
+   "n": "Packaging Corporation of America",
+   "sector": "소재",
+   "ind": "Paper & Plastic Packaging Products & Materials",
+   "cap": 21140000000.0
+  },
+  {
+   "t": "PTC",
+   "n": "PTC Inc.",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 21390000000.0
+  },
+  {
+   "t": "NI",
+   "n": "NiSource",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 21050000000.0
+  },
+  {
+   "t": "IFF",
+   "n": "International Flavors & Fragrances",
+   "sector": "소재",
+   "ind": "Specialty Chemicals",
+   "cap": 20310000000.0
+  },
+  {
+   "t": "NRG",
+   "n": "NRG Energy",
+   "sector": "유틸리티",
+   "ind": "Independent Power Producers & Energy Traders",
+   "cap": 20630000000.0
+  },
+  {
+   "t": "TROW",
+   "n": "T. Rowe Price",
+   "sector": "금융",
+   "ind": "Asset Management & Custody Banks",
+   "cap": 20790000000.0
+  },
+  {
+   "t": "SYF",
+   "n": "Synchrony Financial",
+   "sector": "금융",
+   "ind": "Consumer Finance",
+   "cap": 19720000000.0
+  },
+  {
+   "t": "EFX",
+   "n": "Equifax",
+   "sector": "산업재",
+   "ind": "Research & Consulting Services",
+   "cap": 20390000000.0
+  },
+  {
+   "t": "DD",
+   "n": "DuPont",
+   "sector": "산업재",
+   "ind": "Industrial Conglomerates",
+   "cap": 20150000000.0
+  },
+  {
+   "t": "SN",
+   "n": "SharkNinja",
+   "sector": "임의소비재",
+   "ind": "Household Appliances",
+   "cap": 34780000000.0
+  },
+  {
+   "t": "LUV",
+   "n": "Southwest Airlines",
+   "sector": "산업재",
+   "ind": "Passenger Airlines",
+   "cap": 20040000000.0
+  },
+  {
+   "t": "SW",
+   "n": "Smurfit Westrock",
+   "sector": "소재",
+   "ind": "Paper & Plastic Packaging Products & Materials",
+   "cap": 19930000000.0
   },
   {
    "t": "ZBH",
    "n": "Zimmer Biomet",
    "sector": "헬스케어",
    "ind": "Health Care Equipment",
-   "cap": 20160000000.0
+   "cap": 19880000000.0
   },
   {
    "t": "INCY",
    "n": "Incyte",
    "sector": "헬스케어",
    "ind": "Biotechnology",
-   "cap": 23920000000.0
+   "cap": 23740000000.0
   },
   {
-   "t": "EXE",
-   "n": "Expand Energy",
-   "sector": "에너지",
-   "ind": "Oil & Gas Exploration & Production",
-   "cap": 19880000000.0
-  },
-  {
-   "t": "TSCO",
-   "n": "Tractor Supply",
-   "sector": "임의소비재",
-   "ind": "Other Specialty Retail",
-   "cap": 19580000000.0
-  },
-  {
-   "t": "LNT",
-   "n": "Alliant Energy",
-   "sector": "유틸리티",
-   "ind": "Electric Utilities",
-   "cap": 19160000000.0
-  },
-  {
-   "t": "SWKS",
-   "n": "Skyworks Solutions",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 19240000000.0
-  },
-  {
-   "t": "SNA",
-   "n": "Snap-on",
-   "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 18450000000.0
-  },
-  {
-   "t": "SBAC",
-   "n": "SBA Communications",
-   "sector": "부동산",
-   "ind": "Telecom Tower REITs",
-   "cap": 18140000000.0
-  },
-  {
-   "t": "CF",
-   "n": "CF Industries",
-   "sector": "소재",
-   "ind": "Fertilizers & Agricultural Chemicals",
-   "cap": 17590000000.0
-  },
-  {
-   "t": "NDSN",
-   "n": "Nordson Corporation",
-   "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 18860000000.0
-  },
-  {
-   "t": "J",
-   "n": "Jacobs Solutions",
-   "sector": "산업재",
-   "ind": "Construction & Engineering",
-   "cap": 17910000000.0
-  },
-  {
-   "t": "GIS",
-   "n": "General Mills",
-   "sector": "필수소비재",
-   "ind": "Packaged Foods & Meats",
-   "cap": 17820000000.0
-  },
-  {
-   "t": "JBHT",
-   "n": "J.B. Hunt",
-   "sector": "산업재",
-   "ind": "Cargo Ground Transportation",
-   "cap": 22270000000.0
-  },
-  {
-   "t": "L",
-   "n": "Loews Corporation",
-   "sector": "금융",
-   "ind": "Multi-line Insurance",
-   "cap": 21870000000.0
-  },
-  {
-   "t": "IEX",
-   "n": "IDEX Corporation",
-   "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 17530000000.0
-  },
-  {
-   "t": "LDOS",
-   "n": "Leidos",
-   "sector": "산업재",
-   "ind": "Diversified Support Services",
-   "cap": 17180000000.0
-  },
-  {
-   "t": "TSN",
-   "n": "Tyson Foods",
-   "sector": "필수소비재",
-   "ind": "Packaged Foods & Meats",
-   "cap": 21600000000.0
-  },
-  {
-   "t": "ESS",
-   "n": "Essex Property Trust",
-   "sector": "부동산",
-   "ind": "Multi-Family Residential REITs",
-   "cap": 18230000000.0
-  },
-  {
-   "t": "KEY",
-   "n": "KeyCorp",
-   "sector": "금융",
-   "ind": "Regional Banks",
-   "cap": 20560000000.0
-  },
-  {
-   "t": "HST",
-   "n": "Host Hotels & Resorts",
-   "sector": "부동산",
-   "ind": "Hotel & Resort REITs",
-   "cap": 17820000000.0
-  },
-  {
-   "t": "BALL",
-   "n": "Ball Corporation",
-   "sector": "소재",
-   "ind": "Metal, Glass & Plastic Containers",
-   "cap": 17300000000.0
-  },
-  {
-   "t": "RVTY",
-   "n": "Revvity",
-   "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 17400000000.0
-  },
-  {
-   "t": "WRB",
-   "n": "W. R. Berkley Corporation",
-   "sector": "금융",
-   "ind": "Property & Casualty Insurance",
-   "cap": 29800000000.0
-  },
-  {
-   "t": "CHRW",
-   "n": "C.H. Robinson",
-   "sector": "산업재",
-   "ind": "Air Freight & Logistics",
-   "cap": 17129999999.999998
-  },
-  {
-   "t": "CRL",
-   "n": "Charles River Laboratories",
-   "sector": "헬스케어",
-   "ind": "Life Sciences Tools & Services",
-   "cap": 17230000000.0
-  },
-  {
-   "t": "IP",
-   "n": "International Paper",
+   "t": "AMCR",
+   "n": "Amcor",
    "sector": "소재",
    "ind": "Paper & Plastic Packaging Products & Materials",
-   "cap": 17040000000.0
+   "cap": 19670000000.0
   },
   {
-   "t": "GPC",
-   "n": "Genuine Parts Company",
+   "t": "BBY",
+   "n": "Best Buy",
    "sector": "임의소비재",
-   "ind": "Distributors",
-   "cap": 16940000000.000002
-  },
-  {
-   "t": "MAS",
-   "n": "Masco",
-   "sector": "산업재",
-   "ind": "Building Products",
-   "cap": 16770000000.0
+   "ind": "Computer & Electronics Retail",
+   "cap": 20710000000.0
   },
   {
    "t": "CHTR",
    "n": "Charter Communications",
    "sector": "커뮤니케이션",
    "ind": "Cable & Satellite",
-   "cap": 24690000000.0
+   "cap": 28550000000.0
+  },
+  {
+   "t": "EXE",
+   "n": "Expand Energy",
+   "sector": "에너지",
+   "ind": "Oil & Gas Exploration & Production",
+   "cap": 19550000000.0
+  },
+  {
+   "t": "DOW",
+   "n": "Dow Inc.",
+   "sector": "소재",
+   "ind": "Commodity Chemicals",
+   "cap": 19620000000.0
+  },
+  {
+   "t": "EVRG",
+   "n": "Evergy",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 19590000000.0
+  },
+  {
+   "t": "GPN",
+   "n": "Global Payments",
+   "sector": "금융",
+   "ind": "Transaction & Payment Processing Services",
+   "cap": 22890000000.0
+  },
+  {
+   "t": "FTV",
+   "n": "Fortive",
+   "sector": "산업재",
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 19030000000.0
+  },
+  {
+   "t": "SBAC",
+   "n": "SBA Communications",
+   "sector": "부동산",
+   "ind": "Telecom Tower REITs",
+   "cap": 18810000000.0
+  },
+  {
+   "t": "PFG",
+   "n": "Principal Financial Group",
+   "sector": "금융",
+   "ind": "Life & Health Insurance",
+   "cap": 20840000000.0
+  },
+  {
+   "t": "LNT",
+   "n": "Alliant Energy",
+   "sector": "유틸리티",
+   "ind": "Electric Utilities",
+   "cap": 18590000000.0
+  },
+  {
+   "t": "LDOS",
+   "n": "Leidos",
+   "sector": "산업재",
+   "ind": "Diversified Support Services",
+   "cap": 17480000000.0
+  },
+  {
+   "t": "SNA",
+   "n": "Snap-on",
+   "sector": "산업재",
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 17790000000.0
+  },
+  {
+   "t": "TSCO",
+   "n": "Tractor Supply",
+   "sector": "임의소비재",
+   "ind": "Other Specialty Retail",
+   "cap": 17950000000.0
+  },
+  {
+   "t": "TSN",
+   "n": "Tyson Foods",
+   "sector": "필수소비재",
+   "ind": "Packaged Foods & Meats",
+   "cap": 21810000000.0
+  },
+  {
+   "t": "L",
+   "n": "Loews Corporation",
+   "sector": "금융",
+   "ind": "Multi-line Insurance",
+   "cap": 21700000000.0
+  },
+  {
+   "t": "CF",
+   "n": "CF Industries",
+   "sector": "소재",
+   "ind": "Fertilizers & Agricultural Chemicals",
+   "cap": 16910000000.0
+  },
+  {
+   "t": "ESS",
+   "n": "Essex Property Trust",
+   "sector": "부동산",
+   "ind": "Multi-Family Residential REITs",
+   "cap": 17870000000.0
+  },
+  {
+   "t": "HST",
+   "n": "Host Hotels & Resorts",
+   "sector": "부동산",
+   "ind": "Hotel & Resort REITs",
+   "cap": 17560000000.0
+  },
+  {
+   "t": "J",
+   "n": "Jacobs Solutions",
+   "sector": "산업재",
+   "ind": "Construction & Engineering",
+   "cap": 17320000000.0
+  },
+  {
+   "t": "SWKS",
+   "n": "Skyworks Solutions",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 17710000000.0
   },
   {
    "t": "GEN",
    "n": "Gen Digital",
    "sector": "기술",
    "ind": "Systems Software",
-   "cap": 18580000000.0
+   "cap": 18880000000.0
+  },
+  {
+   "t": "WRB",
+   "n": "W. R. Berkley Corporation",
+   "sector": "금융",
+   "ind": "Property & Casualty Insurance",
+   "cap": 29420000000.0
+  },
+  {
+   "t": "GIS",
+   "n": "General Mills",
+   "sector": "필수소비재",
+   "ind": "Packaged Foods & Meats",
+   "cap": 17059999999.999998
+  },
+  {
+   "t": "GPC",
+   "n": "Genuine Parts Company",
+   "sector": "임의소비재",
+   "ind": "Distributors",
+   "cap": 17010000000.000002
+  },
+  {
+   "t": "NDSN",
+   "n": "Nordson Corporation",
+   "sector": "산업재",
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 17670000000.0
+  },
+  {
+   "t": "BALL",
+   "n": "Ball Corporation",
+   "sector": "소재",
+   "ind": "Metal, Glass & Plastic Containers",
+   "cap": 16649999999.999998
+  },
+  {
+   "t": "JBHT",
+   "n": "J.B. Hunt",
+   "sector": "산업재",
+   "ind": "Cargo Ground Transportation",
+   "cap": 20830000000.0
   },
   {
    "t": "KIM",
    "n": "Kimco Realty",
    "sector": "부동산",
    "ind": "Retail REITs",
-   "cap": 16920000000.000002
-  },
-  {
-   "t": "FSLR",
-   "n": "First Solar",
-   "sector": "기술",
-   "ind": "Semiconductors",
-   "cap": 16469999999.999998
-  },
-  {
-   "t": "ALLE",
-   "n": "Allegion",
-   "sector": "산업재",
-   "ind": "Building Products",
-   "cap": 16250000000.0
-  },
-  {
-   "t": "SWK",
-   "n": "Stanley Black & Decker",
-   "sector": "산업재",
-   "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 16260000000.000002
-  },
-  {
-   "t": "TPL",
-   "n": "Texas Pacific Land Corporation",
-   "sector": "에너지",
-   "ind": "Oil & Gas Exploration & Production",
-   "cap": 18890000000.0
-  },
-  {
-   "t": "TYL",
-   "n": "Tyler Technologies",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 16620000000.000002
-  },
-  {
-   "t": "FDXF",
-   "n": "FedEx Freight",
-   "sector": "산업재",
-   "ind": "Cargo Ground Transportation",
-   "cap": 19890000000.0
+   "cap": 16660000000.0
   },
   {
    "t": "HAS",
    "n": "Hasbro",
    "sector": "임의소비재",
    "ind": "Leisure Products",
-   "cap": 15650000000.0
+   "cap": 16410000000.0
   },
   {
-   "t": "APA",
-   "n": "APA Corporation",
+   "t": "IEX",
+   "n": "IDEX Corporation",
+   "sector": "산업재",
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 16420000000.000002
+  },
+  {
+   "t": "KEY",
+   "n": "KeyCorp",
+   "sector": "금융",
+   "ind": "Regional Banks",
+   "cap": 19300000000.0
+  },
+  {
+   "t": "RVTY",
+   "n": "Revvity",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 16469999999.999998
+  },
+  {
+   "t": "CHRW",
+   "n": "C.H. Robinson",
+   "sector": "산업재",
+   "ind": "Air Freight & Logistics",
+   "cap": 16219999999.999998
+  },
+  {
+   "t": "MAS",
+   "n": "Masco",
+   "sector": "산업재",
+   "ind": "Building Products",
+   "cap": 15920000000.0
+  },
+  {
+   "t": "TYL",
+   "n": "Tyler Technologies",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 16649999999.999998
+  },
+  {
+   "t": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sector": "에너지",
    "ind": "Oil & Gas Exploration & Production",
-   "cap": 15180000000.0
+   "cap": 18470000000.0
   },
   {
-   "t": "AIZ",
-   "n": "Assurant",
-   "sector": "금융",
-   "ind": "Multi-line Insurance",
-   "cap": 15320000000.0
+   "t": "IP",
+   "n": "International Paper",
+   "sector": "소재",
+   "ind": "Paper & Plastic Packaging Products & Materials",
+   "cap": 15630000000.0
   },
   {
-   "t": "ZBRA",
-   "n": "Zebra Technologies",
-   "sector": "기술",
-   "ind": "Electronic Equipment & Instruments",
-   "cap": 15490000000.0
+   "t": "ALLE",
+   "n": "Allegion",
+   "sector": "산업재",
+   "ind": "Building Products",
+   "cap": 15420000000.0
   },
   {
-   "t": "RL",
-   "n": "Ralph Lauren Corporation",
-   "sector": "임의소비재",
-   "ind": "Apparel, Accessories & Luxury Goods",
-   "cap": 23910000000.0
-  },
-  {
-   "t": "LEN",
-   "n": "Lennar",
-   "sector": "임의소비재",
-   "ind": "Homebuilding",
-   "cap": 18780000000.0
-  },
-  {
-   "t": "WY",
-   "n": "Weyerhaeuser",
-   "sector": "부동산",
-   "ind": "Timber REITs",
-   "cap": 14960000000.0
-  },
-  {
-   "t": "EG",
-   "n": "Everest Group",
-   "sector": "금융",
-   "ind": "Reinsurance",
-   "cap": 15450000000.0
-  },
-  {
-   "t": "INVH",
-   "n": "Invitation Homes",
-   "sector": "부동산",
-   "ind": "Single-Family Residential REITs",
-   "cap": 15930000000.0
-  },
-  {
-   "t": "BG",
-   "n": "Bunge Global",
-   "sector": "필수소비재",
-   "ind": "Agricultural Products & Services",
-   "cap": 17800000000.0
-  },
-  {
-   "t": "SMCI",
-   "n": "Supermicro",
-   "sector": "기술",
-   "ind": "Technology Hardware, Storage & Peripherals",
-   "cap": 17090000000.0
+   "t": "CRL",
+   "n": "Charles River Laboratories",
+   "sector": "헬스케어",
+   "ind": "Life Sciences Tools & Services",
+   "cap": 15700000000.0
   },
   {
    "t": "AKAM",
    "n": "Akamai Technologies",
    "sector": "기술",
    "ind": "Internet Services & Infrastructure",
+   "cap": 15570000000.0
+  },
+  {
+   "t": "AIZ",
+   "n": "Assurant",
+   "sector": "금융",
+   "ind": "Multi-line Insurance",
+   "cap": 15000000000.0
+  },
+  {
+   "t": "FSLR",
+   "n": "First Solar",
+   "sector": "기술",
+   "ind": "Semiconductors",
+   "cap": 15130000000.0
+  },
+  {
+   "t": "APA",
+   "n": "APA Corporation",
+   "sector": "에너지",
+   "ind": "Oil & Gas Exploration & Production",
    "cap": 14630000000.0
   },
   {
-   "t": "NVR",
-   "n": "NVR, Inc.",
+   "t": "SWK",
+   "n": "Stanley Black & Decker",
+   "sector": "산업재",
+   "ind": "Industrial Machinery & Supplies & Components",
+   "cap": 14890000000.0
+  },
+  {
+   "t": "LEN",
+   "n": "Lennar",
    "sector": "임의소비재",
    "ind": "Homebuilding",
-   "cap": 14940000000.0
+   "cap": 18040000000.0
   },
   {
-   "t": "DOC",
-   "n": "Healthpeak Properties",
+   "t": "INVH",
+   "n": "Invitation Homes",
    "sector": "부동산",
-   "ind": "Health Care REITs",
-   "cap": 14440000000.0
+   "ind": "Single-Family Residential REITs",
+   "cap": 15610000000.0
   },
   {
-   "t": "FICO",
-   "n": "Fair Isaac",
+   "t": "RKT",
+   "n": "Rocket Companies",
+   "sector": "금융",
+   "ind": "Commercial & Residential Mortgage Finance",
+   "cap": 42200000000.0
+  },
+  {
+   "t": "RL",
+   "n": "Ralph Lauren Corporation",
+   "sector": "임의소비재",
+   "ind": "Apparel, Accessories & Luxury Goods",
+   "cap": 22570000000.0
+  },
+  {
+   "t": "EG",
+   "n": "Everest Group",
+   "sector": "금융",
+   "ind": "Reinsurance",
+   "cap": 14910000000.0
+  },
+  {
+   "t": "WY",
+   "n": "Weyerhaeuser",
+   "sector": "부동산",
+   "ind": "Timber REITs",
+   "cap": 14360000000.0
+  },
+  {
+   "t": "ZBRA",
+   "n": "Zebra Technologies",
    "sector": "기술",
-   "ind": "Application Software",
-   "cap": 14180000000.0
+   "ind": "Electronic Equipment & Instruments",
+   "cap": 14400000000.0
   },
   {
-   "t": "LYB",
-   "n": "LyondellBasell",
-   "sector": "소재",
-   "ind": "Specialty Chemicals",
-   "cap": 17810000000.0
-  },
-  {
-   "t": "TXT",
-   "n": "Textron",
-   "sector": "산업재",
-   "ind": "Aerospace & Defense",
-   "cap": 14170000000.0
-  },
-  {
-   "t": "RDDT",
-   "n": "Reddit",
-   "sector": "커뮤니케이션",
-   "ind": "Interactive Media & Services",
-   "cap": 18840000000.0
+   "t": "BG",
+   "n": "Bunge Global",
+   "sector": "필수소비재",
+   "ind": "Agricultural Products & Services",
+   "cap": 17330000000.0
   },
   {
    "t": "SJM",
    "n": "J.M. Smucker Company (The)",
    "sector": "필수소비재",
    "ind": "Packaged Foods & Meats",
-   "cap": 14180000000.0
+   "cap": 14130000000.0
   },
   {
-   "t": "AVY",
-   "n": "Avery Dennison",
-   "sector": "소재",
-   "ind": "Paper & Plastic Packaging Products & Materials",
-   "cap": 14010000000.0
-  },
-  {
-   "t": "GNRC",
-   "n": "Generac",
+   "t": "FDXF",
+   "n": "FedEx Freight",
    "sector": "산업재",
-   "ind": "Heavy Electrical Equipment",
-   "cap": 13850000000.0
+   "ind": "Cargo Ground Transportation",
+   "cap": 17630000000.0
   },
   {
-   "t": "MAA",
-   "n": "Mid-America Apartment Communities",
-   "sector": "부동산",
-   "ind": "Multi-Family Residential REITs",
-   "cap": 13960000000.0
+   "t": "TXT",
+   "n": "Textron",
+   "sector": "산업재",
+   "ind": "Aerospace & Defense",
+   "cap": 13700000000.0
   },
   {
    "t": "CLX",
    "n": "Clorox",
    "sector": "필수소비재",
    "ind": "Household Products",
+   "cap": 13610000000.0
+  },
+  {
+   "t": "NVR",
+   "n": "NVR, Inc.",
+   "sector": "임의소비재",
+   "ind": "Homebuilding",
+   "cap": 14170000000.0
+  },
+  {
+   "t": "DOC",
+   "n": "Healthpeak Properties",
+   "sector": "부동산",
+   "ind": "Health Care REITs",
+   "cap": 13850000000.0
+  },
+  {
+   "t": "RDDT",
+   "n": "Reddit",
+   "sector": "커뮤니케이션",
+   "ind": "Interactive Media & Services",
+   "cap": 18060000000.0
+  },
+  {
+   "t": "AVY",
+   "n": "Avery Dennison",
+   "sector": "소재",
+   "ind": "Paper & Plastic Packaging Products & Materials",
    "cap": 13570000000.0
+  },
+  {
+   "t": "FICO",
+   "n": "Fair Isaac",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 13340000000.0
+  },
+  {
+   "t": "MAA",
+   "n": "Mid-America Apartment Communities",
+   "sector": "부동산",
+   "ind": "Multi-Family Residential REITs",
+   "cap": 13680000000.0
+  },
+  {
+   "t": "LYB",
+   "n": "LyondellBasell",
+   "sector": "소재",
+   "ind": "Specialty Chemicals",
+   "cap": 16290000000.0
   },
   {
    "t": "BAX",
    "n": "Baxter International",
    "sector": "헬스케어",
    "ind": "Health Care Equipment",
-   "cap": 13450000000.0
-  },
-  {
-   "t": "FIS",
-   "n": "Fidelity National Information Services",
-   "sector": "금융",
-   "ind": "Transaction & Payment Processing Services",
-   "cap": 13470000000.0
-  },
-  {
-   "t": "CSGP",
-   "n": "CoStar Group",
-   "sector": "부동산",
-   "ind": "Real Estate Services",
-   "cap": 13100000000.0
-  },
-  {
-   "t": "IVZ",
-   "n": "Invesco",
-   "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 12900000000.0
+   "cap": 12990000000.0
   },
   {
    "t": "ECHO",
    "n": "EchoStar",
    "sector": "커뮤니케이션",
    "ind": "Wireless Telecommunication Services",
-   "cap": 27220000000.0
+   "cap": 27410000000.0
   },
   {
-   "t": "PNW",
-   "n": "Pinnacle West Capital",
-   "sector": "유틸리티",
-   "ind": "Multi-Utilities",
-   "cap": 12690000000.0
-  },
-  {
-   "t": "TRMB",
-   "n": "Trimble Inc.",
-   "sector": "기술",
-   "ind": "Application Software",
-   "cap": 12490000000.0
+   "t": "CSGP",
+   "n": "CoStar Group",
+   "sector": "부동산",
+   "ind": "Real Estate Services",
+   "cap": 12940000000.0
   },
   {
    "t": "GDDY",
    "n": "GoDaddy",
    "sector": "기술",
    "ind": "Internet Services & Infrastructure",
-   "cap": 11900000000.0
+   "cap": 12070000000.0
   },
   {
-   "t": "MKC",
-   "n": "McCormick & Company",
-   "sector": "필수소비재",
-   "ind": "Packaged Foods & Meats",
-   "cap": 13010000000.0
+   "t": "SMCI",
+   "n": "Supermicro",
+   "sector": "기술",
+   "ind": "Technology Hardware, Storage & Peripherals",
+   "cap": 14750000000.0
   },
   {
-   "t": "REG",
-   "n": "Regency Centers",
-   "sector": "부동산",
-   "ind": "Retail REITs",
-   "cap": 14000000000.0
-  },
-  {
-   "t": "SOLV",
-   "n": "Solventum",
-   "sector": "헬스케어",
-   "ind": "Health Care Technology",
-   "cap": 14510000000.0
-  },
-  {
-   "t": "JKHY",
-   "n": "Jack Henry & Associates",
+   "t": "IVZ",
+   "n": "Invesco",
    "sector": "금융",
-   "ind": "Transaction & Payment Processing Services",
-   "cap": 12020000000.0
+   "ind": "Asset Management & Custody Banks",
+   "cap": 12280000000.0
   },
   {
-   "t": "HII",
-   "n": "Huntington Ingalls Industries",
-   "sector": "산업재",
-   "ind": "Aerospace & Defense",
-   "cap": 12260000000.0
+   "t": "TRMB",
+   "n": "Trimble Inc.",
+   "sector": "기술",
+   "ind": "Application Software",
+   "cap": 12200000000.0
   },
   {
    "t": "TKO",
    "n": "TKO Group Holdings",
    "sector": "커뮤니케이션",
    "ind": "Movies & Entertainment",
-   "cap": 38470000000.0
+   "cap": 39300000000.0
+  },
+  {
+   "t": "MKC",
+   "n": "McCormick & Company",
+   "sector": "필수소비재",
+   "ind": "Packaged Foods & Meats",
+   "cap": 12950000000.0
+  },
+  {
+   "t": "REG",
+   "n": "Regency Centers",
+   "sector": "부동산",
+   "ind": "Retail REITs",
+   "cap": 13900000000.0
+  },
+  {
+   "t": "SOLV",
+   "n": "Solventum",
+   "sector": "헬스케어",
+   "ind": "Health Care Technology",
+   "cap": 14290000000.0
+  },
+  {
+   "t": "HII",
+   "n": "Huntington Ingalls Industries",
+   "sector": "산업재",
+   "ind": "Aerospace & Defense",
+   "cap": 12190000000.0
   },
   {
    "t": "DPZ",
    "n": "Domino's",
    "sector": "임의소비재",
    "ind": "Restaurants",
-   "cap": 11730000000.0
+   "cap": 12040000000.0
   },
   {
-   "t": "GL",
-   "n": "Globe Life",
+   "t": "FIS",
+   "n": "Fidelity National Information Services",
    "sector": "금융",
-   "ind": "Life & Health Insurance",
-   "cap": 11620000000.0
+   "ind": "Transaction & Payment Processing Services",
+   "cap": 12020000000.0
   },
   {
-   "t": "FDS",
-   "n": "FactSet",
-   "sector": "금융",
-   "ind": "Financial Exchanges & Data",
-   "cap": 11430000000.0
+   "t": "PNW",
+   "n": "Pinnacle West Capital",
+   "sector": "유틸리티",
+   "ind": "Multi-Utilities",
+   "cap": 12060000000.0
   },
   {
-   "t": "IT",
-   "n": "Gartner",
-   "sector": "기술",
-   "ind": "IT Consulting & Other Services",
-   "cap": 11670000000.0
-  },
-  {
-   "t": "LII",
-   "n": "Lennox International",
+   "t": "GNRC",
+   "n": "Generac",
    "sector": "산업재",
-   "ind": "Building Products",
-   "cap": 12420000000.0
+   "ind": "Heavy Electrical Equipment",
+   "cap": 11990000000.0
   },
   {
    "t": "COO",
    "n": "Cooper Companies (The)",
    "sector": "헬스케어",
    "ind": "Health Care Supplies",
-   "cap": 10990000000.0
+   "cap": 11510000000.0
+  },
+  {
+   "t": "JKHY",
+   "n": "Jack Henry & Associates",
+   "sector": "금융",
+   "ind": "Transaction & Payment Processing Services",
+   "cap": 11270000000.0
+  },
+  {
+   "t": "IT",
+   "n": "Gartner",
+   "sector": "기술",
+   "ind": "IT Consulting & Other Services",
+   "cap": 11460000000.0
+  },
+  {
+   "t": "FDS",
+   "n": "FactSet",
+   "sector": "금융",
+   "ind": "Financial Exchanges & Data",
+   "cap": 11130000000.0
+  },
+  {
+   "t": "GL",
+   "n": "Globe Life",
+   "sector": "금융",
+   "ind": "Life & Health Insurance",
+   "cap": 11150000000.0
+  },
+  {
+   "t": "LII",
+   "n": "Lennox International",
+   "sector": "산업재",
+   "ind": "Building Products",
+   "cap": 12130000000.0
   },
   {
    "t": "PNR",
    "n": "Pentair",
    "sector": "산업재",
    "ind": "Industrial Machinery & Supplies & Components",
-   "cap": 11300000000.0
-  },
-  {
-   "t": "DECK",
-   "n": "Deckers Brands",
-   "sector": "임의소비재",
-   "ind": "Footwear",
-   "cap": 10810000000.0
-  },
-  {
-   "t": "LULU",
-   "n": "Lululemon Athletica",
-   "sector": "임의소비재",
-   "ind": "Apparel, Accessories & Luxury Goods",
-   "cap": 11420000000.0
+   "cap": 10890000000.0
   },
   {
    "t": "ROL",
    "n": "Rollins, Inc.",
    "sector": "산업재",
    "ind": "Environmental & Facilities Services",
-   "cap": 17620000000.0
+   "cap": 17430000000.0
   },
   {
    "t": "UDR",
    "n": "UDR, Inc.",
    "sector": "부동산",
    "ind": "Multi-Family Residential REITs",
-   "cap": 12560000000.0
+   "cap": 12320000000.0
   },
   {
-   "t": "ALGN",
-   "n": "Align Technology",
-   "sector": "헬스케어",
-   "ind": "Health Care Supplies",
-   "cap": 10920000000.0
-  },
-  {
-   "t": "ALB",
-   "n": "Albemarle Corporation",
-   "sector": "소재",
-   "ind": "Specialty Chemicals",
-   "cap": 10120000000.0
-  },
-  {
-   "t": "BEN",
-   "n": "Franklin Resources",
-   "sector": "금융",
-   "ind": "Asset Management & Custody Banks",
-   "cap": 17740000000.0
+   "t": "DECK",
+   "n": "Deckers Brands",
+   "sector": "임의소비재",
+   "ind": "Footwear",
+   "cap": 9960000000.0
   },
   {
    "t": "BXP",
    "n": "BXP, Inc.",
    "sector": "부동산",
    "ind": "Office REITs",
-   "cap": 11230000000.0
+   "cap": 11040000000.0
+  },
+  {
+   "t": "LULU",
+   "n": "Lululemon Athletica",
+   "sector": "임의소비재",
+   "ind": "Apparel, Accessories & Luxury Goods",
+   "cap": 10160000000.0
   },
   {
    "t": "CPT",
    "n": "Camden Property Trust",
    "sector": "부동산",
    "ind": "Multi-Family Residential REITs",
-   "cap": 9990000000.0
+   "cap": 9830000000.0
   },
   {
    "t": "NWSA",
    "n": "News Corp (Class A)",
    "sector": "커뮤니케이션",
    "ind": "Publishing",
-   "cap": 13850000000.0
+   "cap": 14120000000.0
   },
   {
-   "t": "PODD",
-   "n": "Insulet Corporation",
+   "t": "ALGN",
+   "n": "Align Technology",
    "sector": "헬스케어",
-   "ind": "Health Care Equipment",
-   "cap": 9170000000.0
+   "ind": "Health Care Supplies",
+   "cap": 10220000000.0
   },
   {
    "t": "LVS",
    "n": "Las Vegas Sands",
    "sector": "임의소비재",
    "ind": "Casinos & Gaming",
-   "cap": 22310000000.0
+   "cap": 23140000000.0
+  },
+  {
+   "t": "BEN",
+   "n": "Franklin Resources",
+   "sector": "금융",
+   "ind": "Asset Management & Custody Banks",
+   "cap": 16530000000.000002
+  },
+  {
+   "t": "PODD",
+   "n": "Insulet Corporation",
+   "sector": "헬스케어",
+   "ind": "Health Care Equipment",
+   "cap": 9290000000.0
+  },
+  {
+   "t": "ALB",
+   "n": "Albemarle Corporation",
+   "sector": "소재",
+   "ind": "Specialty Chemicals",
+   "cap": 9220000000.0
   },
   {
    "t": "UHS",
    "n": "Universal Health Services",
    "sector": "헬스케어",
    "ind": "Health Care Facilities",
-   "cap": 10130000000.0
+   "cap": 10280000000.0
   },
   {
    "t": "FRT",
    "n": "Federal Realty Investment Trust",
    "sector": "부동산",
    "ind": "Retail REITs",
-   "cap": 9730000000.0
+   "cap": 9540000000.0
   },
   {
    "t": "NCLH",
    "n": "Norwegian Cruise Line Holdings",
    "sector": "임의소비재",
    "ind": "Hotels, Resorts & Cruise Lines",
-   "cap": 8790000000.0
-  },
-  {
-   "t": "HSIC",
-   "n": "Henry Schein",
-   "sector": "헬스케어",
-   "ind": "Health Care Distributors",
-   "cap": 9280000000.0
+   "cap": 8610000000.0
   },
   {
    "t": "FOX",
    "n": "Fox Corporation (Class B)",
    "sector": "커뮤니케이션",
    "ind": "Broadcasting",
-   "cap": 36480000000.0
+   "cap": 38470000000.0
+  },
+  {
+   "t": "HSIC",
+   "n": "Henry Schein",
+   "sector": "헬스케어",
+   "ind": "Health Care Distributors",
+   "cap": 9390000000.0
   },
   {
    "t": "APTV",
    "n": "Aptiv",
    "sector": "임의소비재",
    "ind": "Automotive Parts & Equipment",
-   "cap": 7700000000.0
+   "cap": 7260000000.0
   },
   {
    "t": "AOS",
    "n": "A. O. Smith",
    "sector": "산업재",
    "ind": "Building Products",
-   "cap": 8920000000.0
+   "cap": 8539999999.999999
   },
   {
    "t": "ERIE",
    "n": "Erie Indemnity",
    "sector": "금융",
    "ind": "Insurance Brokers",
-   "cap": 14380000000.0
+   "cap": 14040000000.0
   },
   {
    "t": "MOS",
    "n": "Mosaic Company (The)",
    "sector": "소재",
    "ind": "Fertilizers & Agricultural Chemicals",
-   "cap": 6960000000.0
-  },
-  {
-   "t": "ARE",
-   "n": "Alexandria Real Estate Equities",
-   "sector": "부동산",
-   "ind": "Office REITs",
-   "cap": 6860000000.0
-  },
-  {
-   "t": "MGM",
-   "n": "MGM Resorts",
-   "sector": "임의소비재",
-   "ind": "Casinos & Gaming",
-   "cap": 8470000000.000001
+   "cap": 6580000000.0
   },
   {
    "t": "WYNN",
    "n": "Wynn Resorts",
    "sector": "임의소비재",
    "ind": "Casinos & Gaming",
-   "cap": 8279999999.999999
+   "cap": 8430000000.0
+  },
+  {
+   "t": "ARE",
+   "n": "Alexandria Real Estate Equities",
+   "sector": "부동산",
+   "ind": "Office REITs",
+   "cap": 6520000000.0
+  },
+  {
+   "t": "MGM",
+   "n": "MGM Resorts",
+   "sector": "임의소비재",
+   "ind": "Casinos & Gaming",
+   "cap": 8340000000.0
   },
   {
    "t": "HRL",
    "n": "Hormel Foods",
    "sector": "필수소비재",
    "ind": "Packaged Foods & Meats",
-   "cap": 10740000000.0
+   "cap": 10490000000.0
   },
   {
    "t": "DVA",
    "n": "DaVita",
    "sector": "헬스케어",
    "ind": "Health Care Services",
-   "cap": 10240000000.0
+   "cap": 10100000000.0
   },
   {
    "t": "BF-B",
    "n": "Brown–Forman",
    "sector": "필수소비재",
    "ind": "Distillers & Vintners",
-   "cap": 13590000000.0
-  },
-  {
-   "t": "NWS",
-   "n": "News Corp (Class B)",
-   "sector": "커뮤니케이션",
-   "ind": "Publishing",
-   "cap": 14400000000.0
+   "cap": 13290000000.0
   },
   {
    "t": "SKYD",
    "n": "Skydance",
    "sector": "커뮤니케이션",
    "ind": "Movies & Entertainment",
-   "cap": 32180000000.0
+   "cap": 34960000000.0
+  },
+  {
+   "t": "NWS",
+   "n": "News Corp (Class B)",
+   "sector": "커뮤니케이션",
+   "ind": "Publishing",
+   "cap": 14700000000.0
   }
  ]
 }
