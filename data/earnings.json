@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 15:47 KST",
+ "updated": "2026-12-12 06:18 KST",
  "companies": {
   "MRVL": {
    "name": "마벨 테크",
@@ -1218,7 +1218,7 @@
    "next": {
     "date": "2026-12-17",
     "rt": "post",
-    "est_eps": 37.95,
+    "est_eps": 38.01,
     "n_est": "8",
     "fq": "Nov/2026",
     "last_year_date": "12/17/2025",
@@ -2477,6 +2477,11 @@
         "d": "2026-12-10",
         "c": 322.66,
         "n": 101.99
+       },
+       {
+        "d": "2026-12-11",
+        "c": 350.8,
+        "n": 110.88
        }
       ],
       "react_idx": 5
@@ -3057,6 +3062,11 @@
         "d": "2026-12-10",
         "c": 322.66,
         "n": 101.99
+       },
+       {
+        "d": "2026-12-11",
+        "c": 350.8,
+        "n": 110.88
        }
       ],
       "react_idx": 5
@@ -3601,7 +3611,16 @@
    "tier": 1,
    "theme": "반도체",
    "mkt": "us",
-   "next": null,
+   "next": {
+    "date": "2027-02-04",
+    "rt": "post",
+    "est_eps": 7.02,
+    "n_est": "6",
+    "fq": "Dec/2026",
+    "last_year_date": "1/29/2026",
+    "last_year_eps": 0.73,
+    "source": "Nasdaq"
+   },
    "history": [
     {
      "date": "2026-10-29",
@@ -10750,7 +10769,16 @@
    "tier": 1,
    "theme": "빅테크·하이퍼스케일러",
    "mkt": "us",
-   "next": null,
+   "next": {
+    "date": "2027-02-04",
+    "rt": "post",
+    "est_eps": 2.47,
+    "n_est": "14",
+    "fq": "Dec/2026",
+    "last_year_date": "2/05/2026",
+    "last_year_eps": 1.95,
+    "source": "Nasdaq"
+   },
    "history": [
     {
      "date": "2026-10-29",
@@ -20467,7 +20495,16 @@
    "tier": 3,
    "theme": "전력·에너지 인프라",
    "mkt": "us",
-   "next": null,
+   "next": {
+    "date": "2027-02-04",
+    "rt": "post",
+    "est_eps": 0.96,
+    "n_est": "3",
+    "fq": "Dec/2026",
+    "last_year_date": "2/05/2026",
+    "last_year_eps": 0.28,
+    "source": "Nasdaq"
+   },
    "history": [
     {
      "date": "2026-10-22",
@@ -26538,7 +26575,16 @@
    "tier": 3,
    "theme": "AI 인프라·통신",
    "mkt": "us",
-   "next": null,
+   "next": {
+    "date": "2027-02-04",
+    "rt": "post",
+    "est_eps": -0.62,
+    "n_est": "4",
+    "fq": "Dec/2026",
+    "last_year_date": "2/05/2026",
+    "last_year_eps": -0.44,
+    "source": "Nasdaq"
+   },
    "history": [
     {
      "date": "2026-11-05",
@@ -32958,8 +33004,8 @@
    "next": {
     "date": "2027-02-03",
     "rt": "pre",
-    "est_eps": 11.09,
-    "n_est": "5",
+    "est_eps": 11.16,
+    "n_est": "6",
     "fq": "Dec/2026",
     "last_year_date": "2/04/2026",
     "last_year_eps": 7.54,
