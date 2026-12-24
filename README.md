@@ -4,6 +4,7 @@
 - `data/events.json` — 일정(한국시간, 롤링). 예약 작업이 갱신.
 - `data/earnings.json` — 학습기업 8분기 실적·±5거래일 주가·다음 발표일 (Nasdaq·Yahoo Finance).
 - `data/market.json` — 시장 체온계·VIX·학습기업 현재가/50일선·비트코인 관련주.
+- `data/newhigh.json` — S&P500 52주 신고가(종가 기준)·상승/하락 종목 수. `us.js`가 메인 상단 '어제 미국장'에 표시.
 - `data/heatmap.json` — 미장(S&P500)·국장(코스피 상위)·ETF(finviz 구성 + EWY·EWT·EWJ·EWZ·SOXS 등) 히트맵.
 - 투쓰의 한마디 — US INSIGHT 클럽(https://us-insight.com/club/67/contents?type=all)으로 가는 링크 카드.
 - `data/voices.json` — 주요 인물의 한마디: 2026년 공개 발언 아카이브(수동 관리, 날짜·요약·짧은 인용·출처).

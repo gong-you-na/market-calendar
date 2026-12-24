@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="pairmap.css"><!-- 실적 위크 짝 지도(기간 한정, 11/5 종료 후 삭제) -->
 <link rel="stylesheet" href="theme.css"><!-- 모노 테마·그레인 유리·스크롤 모션 (2026-11) -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Crect x='7' y='9' width='18' height='15' rx='3' fill='%23fff'/%3E%3Crect x='7' y='9' width='18' height='5' rx='2' fill='%23191F28'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="us.css">
 </head>
 <body>
 <header class="top">
@@ -31,7 +32,7 @@
     </div>
   </div>
   <nav class="wrap secnav" aria-label="섹션 이동">
-    <a href="#sec-tooth">투쓰의 한마디</a><a href="#sec-temp">체온계</a><a href="#sec-heatmap">히트맵</a><a href="#sec-week">마켓 캘린더</a><a href="#sec-liq">BTC 청산맵</a><a href="#sec-cos">실적</a><a href="#sec-voices">인물의 한마디</a>
+    <a href="#sec-tooth">투쓰의 한마디</a><a href="#sec-us">어제 미국장</a><a href="#sec-heatmap">히트맵</a><a href="#sec-temp">체온계</a><a href="#sec-week">마켓 캘린더</a><a href="#sec-liq">BTC 청산맵</a><a href="#sec-cos">실적</a><a href="#sec-voices">인물의 한마디</a>
   </nav>
 </header>
 
@@ -50,18 +51,8 @@
 
   <!-- AI 반도체 수출통제 기록부: 2026-11-30 운영자 결정으로 비공개(대기). 다시 켜려면 AUTOMATION.md 참고 -->
 
-  <!-- 시장 체온계: 미국 / 한국 탭 -->
-  <section class="sec" id="sec-temp">
-    <div class="sec-h">
-      <h2>시장 체온계</h2>
-      <span class="sec-sub" id="tempAsof"></span>
-      <span class="sec-cad">하루 2회 갱신 — 미국 장 마감 16분 후(서머타임 05:16·겨울 06:16 KST) · 한국 장 마감 16분 후(15:46 KST)</span>
-      <div class="sec-tools">
-        <div class="seg" id="tempTab"><button class="on" data-t="us">미국</button><button data-t="kr">한국</button></div>
-      </div>
-    </div>
-    <div class="temp-scroll"><div class="temp" id="temp"></div></div>
-  </section>
+  <!-- 어제 미국장: us.js가 market.json·newhigh.json으로 렌더 -->
+  <section class="sec" id="sec-us"><div class="sec-h"><h2>어제 미국장</h2><span class="sec-sub" id="usAsof"></span><span class="sec-cad">미국 장 마감 후 매일 아침 갱신</span></div><div id="us"></div></section>
 
   <!-- 히트맵 -->
   <section class="sec" id="sec-heatmap">
@@ -82,6 +73,20 @@
       <span><i class="sw tier t1"></i>주도</span><span><i class="sw tier t2"></i>방어</span><span><i class="sw tier t3"></i>탐색</span><span id="hmLegendNote">타일 크기 = 시가총액</span>
     </div>
   </section>
+
+  <!-- 시장 체온계: 미국 / 한국 탭 -->
+  <section class="sec" id="sec-temp">
+    <div class="sec-h">
+      <h2>시장 체온계</h2>
+      <span class="sec-sub" id="tempAsof"></span>
+      <span class="sec-cad">하루 2회 갱신 — 미국 장 마감 16분 후(서머타임 05:16·겨울 06:16 KST) · 한국 장 마감 16분 후(15:46 KST)</span>
+      <div class="sec-tools">
+        <div class="seg" id="tempTab"><button class="on" data-t="us">미국</button><button data-t="kr">한국</button></div>
+      </div>
+    </div>
+    <div class="temp-scroll"><div class="temp" id="temp"></div></div>
+  </section>
+
 
   <!-- 다음 7일 -->
   <section class="sec" id="sec-week">
@@ -192,5 +197,6 @@
 <script src="liq.js"></script>
 <script src="app.js"></script>
 <script src="motion.js"></script>
+<script src="us.js"></script>
 </body>
 </html>
